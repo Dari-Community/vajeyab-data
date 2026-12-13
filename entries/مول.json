@@ -1,0 +1,27 @@
+{
+  "id": "مول",
+  "headword": "مول",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "mul"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "very much, a lot"
+        ]
+      }
+    }
+  ],
+  "etymology": "Perhaps from Arabic موله (muwallah).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "تیل",
+  "headword": "تیل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tēl",
+    "ipa": "[t̪ʰeːl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "vegetable oil, mineral oil"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani तेल / تیل (tel).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%DB%8C%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

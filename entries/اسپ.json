@@ -1,0 +1,28 @@
+{
+  "id": "اسپ",
+  "headword": "اسپ",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "asp",
+    "ipa": "[ʔäsp]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari standard spelling of اسب (asb, “horse”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Inherited from Middle Persian 𐭮𐭥𐭮𐭩𐭠 (sʿsyʾ /⁠asp⁠/), from Old Persian 𐎠𐎿𐎱 (a-s-p /⁠aspa⁠/, “horse”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D9%BE#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

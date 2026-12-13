@@ -1,0 +1,28 @@
+{
+  "id": "کود",
+  "headword": "کود",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kōd",
+    "ipa": "[kʰoːd̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "code"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nLatin caudex\nLatin cōdex\nOld French codebor.\nMiddle English code\nEnglish codebor.\nPersian کود\nBorrowed from English code.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%AF#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "کچالو",
+  "headword": "کچالو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kačālū",
+    "ipa": "[kʰä.t͡ʃʰɑː.lúː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "potato"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani (Hindi कचालू (kacālū) / Urdu کچالو), ultimately from Sanskrit. Doublet of آلو (ālū). / कचालू (kacālū).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%DA%86%D8%A7%D9%84%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

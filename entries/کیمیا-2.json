@@ -1,0 +1,29 @@
+{
+  "id": "کیمیا-2",
+  "headword": "کیمیا",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "kimiyâ",
+    "ipa": "[kʰiː.mi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "rare"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic كِيمِيَاء (kīmiyāʔ), from Ancient Greek χῠμείᾱ (khŭmeíā).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%85%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

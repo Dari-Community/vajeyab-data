@@ -1,0 +1,24 @@
+{
+  "id": "همسایه",
+  "headword": "همسایه",
+  "senses": [
+    {
+      "definition": "کسی که خانه‌اش در نزدیکی خانهٔ دیگری باشد.",
+      "domain": "life",
+      "examples": [
+        {
+          "text": "همسایهٔ ما همیشه با لبخند سلام می‌کند.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

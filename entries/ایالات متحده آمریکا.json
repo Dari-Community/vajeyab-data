@@ -1,0 +1,30 @@
+{
+  "id": "ایالات متحده آمریکا",
+  "headword": "ایالات متحده آمریکا",
+  "variants": [
+    "اِیالاتِ مُتَّحِدهی آمْریکا"
+  ],
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "eyâlât-e mottahede-ye âmrikâ",
+    "ipa": "[ʔi.jɑː.lɑ́ː.t̪ʰɪ mʊt̪.t̪ʰä.ɦɪ.d̪á.jɪ ʔɑːm.ɾiː.kʰɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "misspelling of اِیَالَاتِ مُتَّحِدَهٔ اَمْرِیکَا"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%A7%D9%84%D8%A7%D8%AA%20%D9%85%D8%AA%D8%AD%D8%AF%D9%87%20%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

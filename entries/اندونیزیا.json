@@ -1,0 +1,28 @@
+{
+  "id": "اندونیزیا",
+  "headword": "اندونیزیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "indōnīziyā",
+    "ipa": "[ʔɪn̪.d̪oː.niː.zi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Indonesia (a country and archipelago in maritime Southeast Asia)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Indonesia.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AF%D9%88%D9%86%DB%8C%D8%B2%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

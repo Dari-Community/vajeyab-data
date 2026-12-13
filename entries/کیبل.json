@@ -1,0 +1,28 @@
+{
+  "id": "کیبل",
+  "headword": "کیبل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kēbal",
+    "ipa": "[kʰeː.bál]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cable"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English cable.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D8%A8%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

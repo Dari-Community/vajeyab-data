@@ -1,0 +1,28 @@
+{
+  "id": "ژاله",
+  "headword": "ژاله",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "žâle",
+    "ipa": "[ʒɑː.lá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "hail"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Proto-Indo-European *gʰelh₂d- (“ice”). Cognate with Ancient Greek χάλαζα (khálaza).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%98%D8%A7%D9%84%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

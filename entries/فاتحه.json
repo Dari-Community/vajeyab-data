@@ -1,0 +1,38 @@
+{
+  "id": "فاتحه",
+  "headword": "فاتحه",
+  "variants": [
+    "فاتحه"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "fātiha",
+    "ipa": "[fɑː.t̪ʰe̞.ɦá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "funeral, requiem (gathering held to honor and remember someone who has died)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "condolence (gathering held to comfort or support the friends and family of someone who died)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic فَاتِحَة (fātiḥa).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D8%AA%D8%AD%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "خلق",
+  "headword": "خلق",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "xalq",
+    "ipa": "[xälq]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "People's Democratic Party of Afghanistan"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic خَلْق (ḵalq).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%D9%84%D9%82#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

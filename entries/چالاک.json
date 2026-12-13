@@ -1,0 +1,35 @@
+{
+  "id": "چالاک",
+  "headword": "چالاک",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čâlâk",
+    "ipa": "[t͡ʃʰɑː.lɑ́ːk]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cunning person; quick wit; trickster"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "thief; scammer"
+        ]
+      }
+    }
+  ],
+  "etymology": "Related to چلیدن (čalidan, “to walk proudly, saunter”), ultimately from Proto-Indo-European *kʷel-.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%D9%84%D8%A7%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

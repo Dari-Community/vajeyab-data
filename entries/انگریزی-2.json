@@ -1,0 +1,29 @@
+{
+  "id": "انگریزی-2",
+  "headword": "انگریزی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "angrēzī",
+    "ipa": "[ʔäŋɡ.ɾeː.ziː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "synonym of انگلیسی (inglīsī, “English, British”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani اَن٘گْریزِی / अंग्रेज़ी (aṅgrezī). By surface analysis, انگریز (angrēz, “English (person)”) + ـی (-ī, suffix forming adjectives).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%D8%B1%DB%8C%D8%B2%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

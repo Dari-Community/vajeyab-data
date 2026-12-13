@@ -1,0 +1,28 @@
+{
+  "id": "جال",
+  "headword": "جال",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jāl",
+    "ipa": "[d͡ʒɑːl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "net"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Urdu جال (jāl), from Sanskrit जाल (jāla).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

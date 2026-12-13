@@ -1,0 +1,28 @@
+{
+  "id": "سرکس",
+  "headword": "سرکس",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "sarkas",
+    "ipa": "[säɾ.kʰás]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "circus"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English circus, possibly via Urdu سَرْکَس (sarkas).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%DA%A9%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

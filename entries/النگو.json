@@ -1,0 +1,26 @@
+{
+  "id": "النگو",
+  "headword": "النگو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "alangu"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "bangle, bracelet without clasp"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%86%DA%AF%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

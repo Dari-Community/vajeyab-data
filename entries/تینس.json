@@ -1,0 +1,28 @@
+{
+  "id": "تینس",
+  "headword": "تینس",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tēnas",
+    "ipa": "[t̪ʰeː.nás]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "tennis"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Urdu ٹینس (ṭenis), from English tennis.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%DB%8C%D9%86%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

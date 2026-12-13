@@ -1,0 +1,28 @@
+{
+  "id": "چوری",
+  "headword": "چوری",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čûrî",
+    "ipa": "[t͡ʃʰuː.ɾíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "bangle"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani چوڑی / चूड़ी (cūṛī).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "میده-3",
+  "headword": "میده",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mīda",
+    "ipa": "[miː.d̪ä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a chaste woman"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D8%AF%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 3
+}

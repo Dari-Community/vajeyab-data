@@ -1,0 +1,35 @@
+{
+  "id": "لوت",
+  "headword": "لوت",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "lūt",
+    "ipa": "[luːt]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "loot"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "paper money"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani (Hindi लूट (lūṭ) / Urdu لُوٹ (lūṭ)), from Prakrit लुट्ट (luṭṭa, “robbed”), from Sanskrit लुण्ट् (luṇṭ). See there for more.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

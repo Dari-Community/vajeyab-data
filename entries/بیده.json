@@ -1,0 +1,35 @@
+{
+  "id": "بیده",
+  "headword": "بیده",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bīda",
+    "ipa": "[biː.d̪á]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "twisted strands of alfalfa or grass used as fodder in winter"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "fleece, an amount of wool cut from a sheep"
+        ]
+      }
+    }
+  ],
+  "etymology": "Also Pashto بيده (bēdá) in the same meaning. The same root as in Avestan 𐬬𐬀𐬉𐬙𐬌 (vaēti, “willow”), extension of Proto-Indo-European *weh₁y- (“to twist, to wind”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%D8%AF%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

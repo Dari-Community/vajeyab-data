@@ -1,0 +1,28 @@
+{
+  "id": "لیبیا",
+  "headword": "لیبیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "lībiyā",
+    "ipa": "[liː.bi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Libya (a country in North Africa)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Libya.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%84%DB%8C%D8%A8%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

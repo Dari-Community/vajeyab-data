@@ -1,0 +1,28 @@
+{
+  "id": "هندواروپائی‌شناسی",
+  "headword": "هندواروپائی‌شناسی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "hindu-urūpā'ī-šināsī",
+    "ipa": "[hɪn̪.d̪ʊ.ʔʊ.ɾuː.pʰɑː.ʔiː.ʃɪ.nɑː.siː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Indo-European studies, Indo-Europeanistics"
+        ]
+      }
+    }
+  ],
+  "etymology": "From هندواروپائیشناس (hindu-urūpā'ī-šinās, “Indo-Europeanist”) + ـی (-ī). By surface analysis, هندواروپائی (hindu-urūpā'ī, “Indo-European”) + ـشناسی (-šināsī).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF%D9%88%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%D8%A6%DB%8C%E2%80%8C%D8%B4%D9%86%D8%A7%D8%B3%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

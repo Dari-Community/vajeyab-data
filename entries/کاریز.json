@@ -1,0 +1,42 @@
+{
+  "id": "کاریز",
+  "headword": "کاریز",
+  "variants": [
+    "کاهریز",
+    "کهریز"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kārēz",
+    "ipa": "[kʰɑː.ɾeːz]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "qanat, karez"
+        ]
+      },
+      "examples": [
+        {
+          "text": "و کسانی که شهرها و دیهها و بناها و کاریزها ساختند و غم این جهان بخوردند آن همه بگذاشتند و برفتند […]",
+          "source": "enwiktionary"
+        },
+        {
+          "text": "سزد که دو رخ کاریز آب دیده کنی که ریز ریز بخواهدت ریختن کاریز",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "From earlier form کاهریز (kāhrēz) or کهریز (kahrēz), from Middle Persian [Book Pahlavi needed] (ksryc /⁠kahrēz⁠/) (compare Manichaean Middle Persian 𐫞𐫍𐫡𐫏𐫉 (qhryz /⁠kahrēz⁠/, “qanat”), Parthian 𐫞𐫍𐫡𐫏𐫝 (qhryc /⁠kahrēz⁠/, “qanat”) and Khunsari کیریز (/⁠kēⁱrīz)⁠/), or compound of کاه (kāh, “straw”) + ریز (rēz, “to throw”). They used to throw straws in qanats' wells to see how rapid the movement of water is for repair purposes.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1%DB%8C%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

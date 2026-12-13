@@ -1,0 +1,28 @@
+{
+  "id": "سنبله",
+  "headword": "سنبله",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "sunbula",
+    "ipa": "[sʊm.bʊ.lá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "the sixth month of the solar Persian calendar."
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Semitic *šu(n)bulat-\nArabic سُنْبُلَة (sunbula)bor.\nPersian سنبله\nBorrowed from Arabic سُنْبُلَة (sunbula).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D9%86%D8%A8%D9%84%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

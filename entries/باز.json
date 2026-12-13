@@ -1,0 +1,28 @@
+{
+  "id": "باز",
+  "headword": "باز",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "bāz",
+    "ipa": "[bɑːz]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "then"
+        ]
+      }
+    }
+  ],
+  "etymology": "Inherited from Middle Persian [Book Pahlavi needed] (LAWHL /⁠abāz⁠/, “back, again, re-”), [Book Pahlavi needed] (ʾp̄ʾc), Manichaean Middle Persian 𐫀𐫁𐫀𐫝 (ʾbʾc), from Proto-Iranian *apāča- (“back”), derived from Proto-Iranian *apānk- (“behind”), from Proto-Iranian *Hápa (“off, away”), from Proto-Indo-Iranian *Hápa (“off, away”).\nLess likely, from Proto-Indo-European *bʰe (instrumental particle) + *-ǵʰs (“out”), and cognate with Sanskrit बहिस् (bahis, “out, aside from”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

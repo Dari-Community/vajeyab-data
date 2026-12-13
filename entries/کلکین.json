@@ -1,0 +1,28 @@
+{
+  "id": "کلکین",
+  "headword": "کلکین",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kilkīn",
+    "ipa": "[kʰɪl.kʰíːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "window"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani کِھڑْکی / खिड़की (khiṛkī), possibly via Mughal Persian, ultimately from Sanskrit खटक्किका (khaṭakkikā). Unlikely to have been transmitted via Pashto کړکۍ (kaṛkay), due to major vowel changes in Pashto that did not occur in Dari.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DA%A9%DB%8C%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

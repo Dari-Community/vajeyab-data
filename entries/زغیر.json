@@ -1,0 +1,34 @@
+{
+  "id": "زغیر",
+  "headword": "زغیر",
+  "variants": [
+    "زغر",
+    "ذغیر",
+    "ذغر",
+    "زعیر"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "zeġir",
+    "ipa": "[zɪ.ɣíːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "flax (Linum usitatissimum)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Apparently related to the Sogdian borrowing زغار (zaġâr, “damp soil”), as زغیر (zeġir), زغر (zeġer) and زغار (zaġâr) are all given as a kind of food or cereal (طَعَام (ṭaʕām)) by Burhān-i Qāṭiʼ.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B2%D8%BA%DB%8C%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

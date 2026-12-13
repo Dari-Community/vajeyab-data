@@ -1,0 +1,43 @@
+{
+  "id": "روم-2",
+  "headword": "روم",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "rôm",
+    "ipa": "[roːm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Rome (a major city, the capital of Italy and the Italian region of Lazio, located on the Tiber River; the ancient capital of the Roman Empire)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Rome (a metropolitan city of Lazio, Italy)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Rome, Ancient Rome (an ancient empire based out of the city of Rome, covering vast territories in Europe, Asia and Africa; in full, Roman Empire)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Rome.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

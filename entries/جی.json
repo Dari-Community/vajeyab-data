@@ -1,0 +1,28 @@
+{
+  "id": "جی",
+  "headword": "جی",
+  "partOfSpeech": "particle",
+  "pronunciation": {
+    "dari": "jī",
+    "ipa": "[d͡ʒiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "an honorific particle used in a small number of titles and professions"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani जी / جی (jī). Used only in a limited number of titles and, according to قاموس کبیر افغانستان, arose due to the influence of Indian and Pakistani service workers.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

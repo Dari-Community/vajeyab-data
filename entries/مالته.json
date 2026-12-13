@@ -1,0 +1,28 @@
+{
+  "id": "مالته",
+  "headword": "مالته",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mâlte",
+    "ipa": "[mɑːl̪.t̪ʰá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "orange"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Pashto مالټه, from Hindustani (Hindi माल्टा (mālṭā) / Urdu مالٹا (mālṭā)), originally the name of certain cultivars from Malta introduced by the Portuguese. Further derived from English, Italian, and Maltese Malta, from Arabic مَالِطَا (māliṭā), from Latin Melita, from Ancient Greek Μελίτη (Melítē).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%84%D8%AA%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

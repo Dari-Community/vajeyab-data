@@ -1,0 +1,31 @@
+{
+  "id": "کیلومتر",
+  "headword": "کیلومتر",
+  "variants": [
+    "کیلومطر"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kilometr",
+    "ipa": "[kʰiː.loː.mɪ́t̪ɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "kilometre, kilometer"
+        ]
+      }
+    }
+  ],
+  "etymology": "From French kilomètre.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

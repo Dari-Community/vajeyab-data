@@ -1,0 +1,28 @@
+{
+  "id": "ایتوپیا",
+  "headword": "ایتوپیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "ītūpiyā",
+    "ipa": "[ʔiː.t̪ʰuː.pʰi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Ethiopia (a country in East Africa)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Urdu اِتھوپیا (īthūpiya), from English Ethiopia, from Latin Ethiopia, from Ancient Greek Αἰθιοπία (Aithiopía).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%AA%D9%88%D9%BE%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

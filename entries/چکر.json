@@ -1,0 +1,27 @@
+{
+  "id": "چکر",
+  "headword": "چکر",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čakar",
+    "ipa": "[t͡ʃʰä.kʰäɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "promenade"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%DA%A9%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

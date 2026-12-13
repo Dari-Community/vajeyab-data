@@ -1,0 +1,28 @@
+{
+  "id": "گلپی",
+  "headword": "گلپی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "gulpī",
+    "ipa": "[ɡʊl.pʰíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cauliflower"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *keh₂ulisder.\nLatin caulem\nOld Galician-Portuguese coue\nOld Galician-Portuguese couve\nPortuguese couvebor.\nUrdu گوبھی (gobhī)\n▲\nPortuguese couvebor.\nHindi गोभी (gobhī)\nHindustanibor.?\nProto-Indo-European *Hwerdʰ-der.?\nProto-Indo-Iranian *(H)wardʰ-\nProto-Iranian *wardah\nOld Persian *vr̥dah\nMiddle Persian gwl (gul)\nClassical Persian گُل (gul)?\nPersian گلپی\nUncertain, but probably a corruption of Hindustani گوبھی (gobhī) / गोभी (gobhī), in analogy to گل (gul /gol).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%AF%D9%84%D9%BE%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

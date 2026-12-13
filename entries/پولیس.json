@@ -1,0 +1,28 @@
+{
+  "id": "پولیس",
+  "headword": "پولیس",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pōlīs",
+    "ipa": "[pʰoː.liːs]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "police"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English police.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%84%DB%8C%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

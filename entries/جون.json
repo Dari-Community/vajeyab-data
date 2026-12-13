@@ -1,0 +1,28 @@
+{
+  "id": "جون",
+  "headword": "جون",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "jūn",
+    "ipa": "[d͡ʒuːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "June"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *dyew-der.?\nProto-Indo-European *h₂ey-\nProto-Indo-European *-u\nProto-Indo-European *h₂óyuder.?\nProto-Indo-European *-Hōder.\nLatin Iūnō\nProto-Indo-European *-(i)yós\nProto-Italic *-ijos\nProto-Italic *-ios\nOld Latin -ios\nLatin -ius\nLatin Iūnius\nLatin iūnius\nOld French juinbor.\nMiddle English Juyn\nMiddle English June\nEnglish Junebor.\nPersian جون\nBorrowed from English June.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "سپتمبر",
+  "headword": "سپتمبر",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "siptimbar",
+    "ipa": "[sɪp.t̪ʰɪm.bäɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "September"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Afroasiatic *sṗɣ?\nProto-Semitic *šabʕ-bor.?\nProto-Indo-European *septḿ̥\nProto-Italic *septəm\nLatin septem\nLatin September\nOld French septembreder.\nOld English\nMiddle English\nEnglish Septemberbor.\nPersian سپتمبر\nBorrowed from English September.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D9%BE%D8%AA%D9%85%D8%A8%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

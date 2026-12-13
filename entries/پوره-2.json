@@ -1,0 +1,35 @@
+{
+  "id": "پوره-2",
+  "headword": "پوره",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "pūra",
+    "ipa": "[pʰuː.ɾá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "wholly, completely"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "thoroughly, exactly"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D8%B1%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

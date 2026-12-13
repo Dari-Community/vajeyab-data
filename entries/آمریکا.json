@@ -1,0 +1,31 @@
+{
+  "id": "آمریکا",
+  "headword": "آمریکا",
+  "variants": [
+    "امریکا"
+  ],
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "âmrikâ",
+    "ipa": "[ʔɑːm.ɾiː.kʰɑ́ː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "America, United States of America (a country in North America; in full, United States of America; official name: ایالات متحدهٔ آمریکا (eyâlât-e mottahede-ye âmrikâ))"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *h₃emh₃-\nProto-Germanic *amalą\nProto-Indo-European *h₃reǵ-\nProto-Indo-European *-s\nProto-Indo-European *h₃rḗǵs\nProto-Celtic *rīxsbor.\nProto-Germanic *rīks\nProto-Germanic *Amalarīksder.\nProto-Indo-European *ḱey-\nProto-Indo-European *-mos\nProto-Indo-European *ḱóymos\nProto-Indo-European *teḱ-\nProto-Indo-European *-éyti\nProto-Indo-European *tḱéytibf.\nProto-Indo-European *tḱey-\nProto-Indo-European *-mos\nProto-Indo-European *tḱóymos\nProto-Germanic *haimaz\n▲\nProto-Germanic *rīks\nProto-Germanic *Haimarīksder.?\nItalian Amerigoder.\nNew Latin Americalbor.\nEnglish Americabor.\nPersian آمریکا\nA late borrowing from English America.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

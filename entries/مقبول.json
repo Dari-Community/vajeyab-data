@@ -1,0 +1,41 @@
+{
+  "id": "مقبول",
+  "headword": "مقبول",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "maqbūl",
+    "ipa": "[mäq.buːl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "attractive: beautiful, pretty; handsome"
+        ]
+      },
+      "examples": [
+        {
+          "text": "مویش خیلی مقبوله!",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "cute, adorable"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic مَقْبُول (maqbūl), passive participle of قَبِلَ (qabila, “to accept”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%A8%D9%88%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

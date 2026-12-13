@@ -1,0 +1,35 @@
+{
+  "id": "آه",
+  "headword": "آه",
+  "partOfSpeech": "interjection",
+  "pronunciation": {
+    "dari": "āh",
+    "ipa": "[ʔɑːʱ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "yeah, mm-hmm, uh-huh"
+        ]
+      }
+    }
+  ],
+  "etymology": "Onomatopoeic. Compare Japanese ああ (ā, “yeah”), colloquial Arabic آه (ʔāh, “yes”), and colloquial Iranian Persian ها (hâ).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "محاذ",
+  "headword": "محاذ",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mahāz",
+    "ipa": "[mä.ɦɑ́ːz]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "battlefront, warfront"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "front, political party"
+        ]
+      },
+      "examples": [
+        {
+          "text": "مَحَاذِ مِلِّیِ اِسْلَامِیِ اَفْغَانِسْتَان",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "From محاذی (muhāzī, “touching, facing, opposite”) from Arabic مُحَاذٍ (muḥāḏin, “facing”, adjective), with reanalysis of its trailing ی (ī) as the ezafe, and as for the later vocalization maybe also repatterning to an Arabic noun transfix, or anticipatory vowel assimilation.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D8%B0#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

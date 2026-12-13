@@ -1,0 +1,29 @@
+{
+  "id": "معروف",
+  "headword": "معروف",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "ma'rūf",
+    "ipa": "[mäʔ.ɾúːf]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "ma'ruf (vowel); see مَعْرُوف و مَجْهُول (ma'rūf u majhūl)."
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nArabic عَرَفَ (ʕarafa)\nArabic مَعْرُوف (maʕrūf)bor.\nPersian معروف\nBorrowed from Arabic مَعْرُوف (maʕrūf).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%B1%D9%88%D9%81#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

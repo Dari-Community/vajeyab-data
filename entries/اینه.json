@@ -1,0 +1,47 @@
+{
+  "id": "اینه",
+  "headword": "اینه",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "ēna"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "here is, here's"
+        ]
+      },
+      "examples": [
+        {
+          "text": "بفرمایین، اینه دو صد هزار افغانی.",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "is here"
+        ]
+      },
+      "examples": [
+        {
+          "text": "«کلی موتر خم کجاس؟» / «اینه»",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Not attested in Classical Persian. Instead, a univerbation of این (īn /in, “this”) + است (ast, “is”). However, the pronunciation more closely reflects Early New Persian این (ēn), and may have existed in regional colloquial-Persian dialects early on.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D9%86%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

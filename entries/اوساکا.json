@@ -1,0 +1,35 @@
+{
+  "id": "اوساکا",
+  "headword": "اوساکا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "ōsākā",
+    "ipa": "[ʔoː.sɑː.kʰɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Osaka (the capital city of Osaka Prefecture, Japan)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Osaka (a prefecture on the island of Honshū, Japan)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Osaka, from Japanese 大(おお)阪(さか) (Ōsaka, literally “large hill”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%88%D8%B3%D8%A7%DA%A9%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

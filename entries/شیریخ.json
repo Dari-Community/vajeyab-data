@@ -1,0 +1,28 @@
+{
+  "id": "شیریخ",
+  "headword": "شیریخ",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "šīryax",
+    "ipa": "[ʃiːɾ.jäx]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "ice cream"
+        ]
+      }
+    }
+  ],
+  "etymology": "Portmanteau of شیر (“milk”) + یخ (“ice”)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%DB%8C%D8%B1%DB%8C%D8%AE#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

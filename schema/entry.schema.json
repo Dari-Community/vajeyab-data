@@ -1,0 +1,300 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Dari-Community/vajeyab-data/schema/entry.schema.json",
+  "title": "Vajeyab dictionary entry",
+  "description": "One headword of the Vajeyab Dari dictionary. Modelled loosely on OASIS DMLex core (entry > sense) with Dari-specific fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "headword",
+    "status",
+    "senses",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable id: the normalized headword, plus -2, -3 for homographs. Must match the file name.",
+      "pattern": "^[\\u0600-\\u06FF\\u200C ]+(-[0-9]+)?$"
+    },
+    "headword": {
+      "type": "string",
+      "minLength": 1
+    },
+    "homograph": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "variants": {
+      "type": "array",
+      "description": "Other accepted spellings.",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "partOfSpeech": {
+      "type": "string",
+      "enum": [
+        "noun",
+        "verb",
+        "compound-verb",
+        "adjective",
+        "adverb",
+        "pronoun",
+        "preposition",
+        "determiner",
+        "postposition",
+        "conjunction",
+        "interjection",
+        "numeral",
+        "particle",
+        "phrase",
+        "proverb",
+        "proper-noun",
+        "affix"
+      ]
+    },
+    "pronunciation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dari": {
+          "type": "string",
+          "description": "Romanized Dari (Kabuli) pronunciation, keeping majhul vowels ē and ō, e.g. shēr."
+        },
+        "ipa": {
+          "type": "string"
+        },
+        "audio": {
+          "type": "string",
+          "description": "Relative path or URL to an openly licensed recording."
+        }
+      }
+    },
+    "senses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/sense"
+      }
+    },
+    "iranianEquivalent": {
+      "type": "array",
+      "description": "Word(s) used in Iranian Persian for the same meaning, when different from Dari.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "etymology": {
+      "type": "string"
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "target"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "synonym",
+              "antonym",
+              "derived",
+              "compound",
+              "see-also"
+            ]
+          },
+          "target": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "frequencyRank": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "in-review",
+        "reviewed"
+      ],
+      "description": "draft = imported or AI-written, not checked; in-review = an editor is working on it; reviewed = checked by at least one native editor."
+    },
+    "reviewers": {
+      "type": "array",
+      "description": "GitHub usernames of the editors who reviewed this entry.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Internal editor notes; not shown to readers."
+    }
+  },
+  "$defs": {
+    "label": {
+      "enum": [
+        "kabuli",
+        "herati",
+        "hazaragi",
+        "badakhshi",
+        "panjshiri",
+        "mazari",
+        "kandahari-dari",
+        "formal",
+        "colloquial",
+        "literary",
+        "archaic",
+        "slang",
+        "vulgar",
+        "religious",
+        "technical",
+        "loanword",
+        "neologism"
+      ]
+    },
+    "sense": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "definition": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Definition written in Dari. Required once the entry is reviewed."
+        },
+        "labels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/label"
+          },
+          "uniqueItems": true
+        },
+        "domain": {
+          "type": "string",
+          "description": "Subject field, e.g. food, nature, law."
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string",
+                "description": "Source id from the entry's sources, or 'editor' for an editor-written example."
+              }
+            }
+          }
+        },
+        "translations": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ps": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "en": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "definition"
+          ]
+        },
+        {
+          "required": [
+            "translations"
+          ]
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "editor",
+            "vajeyab-v0",
+            "enwiktionary",
+            "fawiktionary",
+            "wikidata",
+            "panlex",
+            "oped",
+            "ai-draft"
+          ]
+        },
+        "ref": {
+          "type": "string",
+          "description": "Page title, lexeme id or URL in that source."
+        },
+        "license": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "reviewed"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reviewers"
+        ],
+        "properties": {
+          "reviewers": {
+            "minItems": 1
+          },
+          "senses": {
+            "items": {
+              "required": [
+                "definition"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

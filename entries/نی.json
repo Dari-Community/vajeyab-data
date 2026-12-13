@@ -1,0 +1,28 @@
+{
+  "id": "نی",
+  "headword": "نی",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "nē",
+    "ipa": "[neː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "no"
+        ]
+      }
+    }
+  ],
+  "etymology": "Inherited from Middle Persian 𐭫𐭠 / 𐭭𐭩 (nē), from Proto-Iranian *ná, from Proto-Indo-Iranian *ná, from Proto-Indo-European *né (“not”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%86%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

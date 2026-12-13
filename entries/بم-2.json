@@ -1,0 +1,29 @@
+{
+  "id": "بم-2",
+  "headword": "بم",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bam",
+    "ipa": "[bäm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "bomb"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English bomb, possibly via Urdu بَمْ (bam).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

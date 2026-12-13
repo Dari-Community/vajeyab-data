@@ -1,0 +1,28 @@
+{
+  "id": "کمپیوتر",
+  "headword": "کمپیوتر",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kampyūtar",
+    "ipa": "[kʰämp.juː.t̪ʰáɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "computer"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately derived from English computer. Either directly or via Hindustani کَمْپْیُوٹَر (kampyūṭar) / कंप्यूटर (kampyūṭar)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%85%D9%BE%DB%8C%D9%88%D8%AA%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

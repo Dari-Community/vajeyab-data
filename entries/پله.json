@@ -1,0 +1,28 @@
+{
+  "id": "پله",
+  "headword": "پله",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pilla",
+    "ipa": "[pʰɪl.lá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "popcorn"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian [Book Pahlavi needed] (plk(y) /⁠pillag⁠/), from Proto-Iranian [Term?], ultimately derived from Proto-Indo-European *ped- (“to walk, step”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D9%84%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

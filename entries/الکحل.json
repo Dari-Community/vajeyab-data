@@ -1,0 +1,35 @@
+{
+  "id": "الکحل",
+  "headword": "الکحل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "alkuhul",
+    "ipa": "[ʔäl.kʰo̞.ɦʊl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alcohol (any of a class of organic compounds (such as ethanol) containing a hydroxyl functional group (-OH))"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "alcohol (beverages containing ethanol)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English alcohol, with influence from Arabic الْكُحْل (al-kuḥl) (a direct boring from Arabic would drop the definite article ال (al-)). Compare Urdu اَلْکُحُل (alkuhul). Doublet of کحل (kuhl /kohl) and (Iranian Persian) الکل (alkol).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%84%DA%A9%D8%AD%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

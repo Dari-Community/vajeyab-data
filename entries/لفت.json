@@ -1,0 +1,28 @@
+{
+  "id": "لفت",
+  "headword": "لفت",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "lift",
+    "ipa": "[lɪft̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "lift (UK), elevator (US)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindi लिफ़्ट (lifṭ), from British English lift.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%84%D9%81%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

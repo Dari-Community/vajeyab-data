@@ -1,0 +1,24 @@
+{
+  "id": "سپیده",
+  "headword": "سپیده",
+  "senses": [
+    {
+      "definition": "روشنایی کم‌رنگی که پیش از طلوع آفتاب در آسمان دیده می‌شود.",
+      "domain": "nature",
+      "examples": [
+        {
+          "text": "سپیده از پشت کوه‌ها پیدا شد.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

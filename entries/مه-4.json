@@ -1,0 +1,28 @@
+{
+  "id": "مه-4",
+  "headword": "مه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mih"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "big, great, mickle"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian 𐫖𐫏𐫆 (myẖ /⁠meh⁠/), from Proto-Iranian *majā́, from Proto-Indo-Iranian *maȷ́ʰā́, from Proto-Indo-European *méǵh₂s (“great”). Cognate with English mickle, much, Latin magnus, Ancient Greek μέγας (mégas).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 4
+}

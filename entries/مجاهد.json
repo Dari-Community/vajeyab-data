@@ -1,0 +1,29 @@
+{
+  "id": "مجاهد",
+  "headword": "مجاهد",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mujāhid",
+    "ipa": "[mʊ.d͡ʒɑː.ɦɪd̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "fighter, warrior; especially a mujahid",
+          "a member of the Afghan mujahideen"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic مُجَاهِد (mujāhid).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D8%A7%D9%87%D8%AF#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

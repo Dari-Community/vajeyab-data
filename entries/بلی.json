@@ -1,0 +1,31 @@
+{
+  "id": "بلی",
+  "headword": "بلی",
+  "variants": [
+    "بله"
+  ],
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "balē",
+    "ipa": "[bá.leː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "yes"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic بَلَى (balā), with an Imāla vowel mutation (compare لیکِن (lēkin), from Arabic لَٰكِن (lākin)).\nThe modern Iranian pronunciation /bæliː/ is a pseudo-archaism to differentiate it from the modern Iranian spelling بَلِه (bale), pronounced /bæle/, which would've been closer to the original pronunciation.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%84%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "تیپ",
+  "headword": "تیپ",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tēp",
+    "ipa": "[t̪ʰeːp]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "tape (for recording)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English tape",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%DB%8C%D9%BE#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

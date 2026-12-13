@@ -1,0 +1,34 @@
+{
+  "id": "میده کردن",
+  "headword": "میده کردن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "mayda kardan",
+    "ipa": "[mäj.d̪ä kʰäɾ.d̪án]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to break, to smash, to shatter"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "to crush, to pulverise"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D8%AF%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

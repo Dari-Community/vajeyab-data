@@ -1,0 +1,28 @@
+{
+  "id": "کته",
+  "headword": "کته",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "kata",
+    "ipa": "[kʰä.t̪ʰä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "big, large"
+        ]
+      }
+    }
+  ],
+  "etymology": "Possibly derived from Old Iranian *katā̆na. Related to Shughni ката (kata, “big; elder; adult”), Ishkashimi ката (kata, “big”), Yaghnobi ка́тта (kátta, “big; aged; eminent”), Pashto کټه (kaṭá, “big”), Parachi کټو (kaṭo, “old”), Sirjani کته (katte, “big, huge”), Khuri کته (kattå, “big, huge”), Karingani کتمه (ketma, “big”), Uzbek katta, Uyghur كاتتا (katta), Turkmen ketde.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

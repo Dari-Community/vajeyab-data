@@ -1,0 +1,32 @@
+{
+  "id": "بی‌بی",
+  "headword": "بی‌بی",
+  "variants": [
+    "بیبی",
+    "بی بی"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bī-bī",
+    "ipa": "[biː.bíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "grandma"
+        ]
+      }
+    }
+  ],
+  "etymology": "Inherited from Manichaean Middle Persian 𐫁𐫏𐫏 𐫁𐫏 (byy by /⁠bībī⁠/, female title), further etymology uncertain, but likely a Lallwort. Compare بابا (bābā /bâbâ, “dad”) and also dialectal بوبو (būbū /bubu, “mother, (a woman's own) sister”).\ncognates and more information\nIranian cognates include Mazanderani بیبی (bī-bī, “grandmother”), Northern Luri and Southern Luri میمی (mīmī, “patrernal aunt, aunt”), Bakhtiari بیوی (bīvī, “the wife of the chief of the tribe and any nobleman, the lady”), Southern Kurdish (dialectal, Gahvareh) میمی (mîmî, “paternal aunt, aunt”), Yaghnobi биби (bibi, “grandmother”), Shughni биби (bibi, “mistress, noble woman, grandmother”), and Ishkashimi bibi (“grandmother”).\nOther etymologies have been proposed but are dubious or disputed:\n* Derived from Middle Turkic (Old Anatolian Turkish بیبی (bibi, “lady, aunt”) and Chagatai بیبی (bibi, “lady, dame”); see also their descendants). It is likelier that Persian was the source of these terms.\n* Relations to بیوه (bēwa /bive) as suggested by some are impossible, according to Doerfer, citing that the two words were different in Manichaean texts, and had different developments overall.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%DB%8C%E2%80%8C%D8%A8%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

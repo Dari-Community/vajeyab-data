@@ -1,0 +1,28 @@
+{
+  "id": "مطلب",
+  "headword": "مطلب",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "matlab",
+    "ipa": "[mät̪.láb]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "meaning"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic مَطْلَب (maṭlab).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%B7%D9%84%D8%A8#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

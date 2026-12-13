@@ -1,0 +1,28 @@
+{
+  "id": "پندک",
+  "headword": "پندک",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pondok",
+    "ipa": "[pʰʊn̪.d̪ʊ́k]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "bud"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian pndk' (pondik, “hazelnut”), from Ancient Greek Ποντικὸν κάρυον (Pontikòn káruon, “Pontic nut”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D9%86%D8%AF%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

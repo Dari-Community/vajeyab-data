@@ -1,0 +1,37 @@
+{
+  "id": "هشتن",
+  "headword": "هشتن",
+  "variants": [
+    "هیشتن"
+  ],
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "hištan",
+    "ipa": "[hɪʃ.t̪ʰán]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to let go, to release"
+        ]
+      },
+      "examples": [
+        {
+          "text": "1207-1273, Rumi, Fīhi Mā Fīh, \"در بیان موانع غیبی\" گفت: «مرا نمیهلند.» چون کار از حد گذشت، خواجه سر در مسجد کرد تا ببیند کیست که نمیهلد. جز کفشی و سایهای کسی ندید و کس نمیجنبید. گفت: «آخر کیست که تو را نمیهلد که بیرون آیی؟»",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Inherited from Middle Persian [script needed] (ŠBKWN-tn' /⁠hištan⁠/) Manichaean Middle Persian [script needed] (hyštn), from Proto-Indo-European *selǵ- (“to let go”). Akin to Middle High German selken (“dribble (clouds)”). Other Indo-Iranian cognates include Central Kurdish ھێشتن (hêştin, “permit”), Northern Luri هێشتێ (hıştı), Pashto ايښودل (iśodəl, “to place”) and Sanskrit सृजति (sṛjati, “discharge, emit”). Also related to Old Armenian արձակ (arjak, “free, loose”) and ապահարզան (apaharzan, “divorce”) which are Iranian borrowings.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%D8%B4%D8%AA%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

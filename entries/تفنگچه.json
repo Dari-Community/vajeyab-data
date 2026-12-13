@@ -1,0 +1,28 @@
+{
+  "id": "تفنگچه",
+  "headword": "تفنگچه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tufangča",
+    "ipa": "[t̪ʰʊ.fäŋɡ.t͡ʃʰá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "handgun"
+        ]
+      }
+    }
+  ],
+  "etymology": "Blend of تفنگ (tofang, “gun”) + تپانچه (tapânča, “pistol”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D9%81%D9%86%DA%AF%DA%86%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

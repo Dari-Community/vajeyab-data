@@ -1,0 +1,32 @@
+{
+  "id": "چای‌بر",
+  "headword": "چای‌بر",
+  "variants": [
+    "چای بر",
+    "چایبر"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čāy-bar",
+    "ipa": "[t͡ʃʰɑːj.bäɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a large multi-litter or gallon sized container for tea."
+        ]
+      }
+    }
+  ],
+  "etymology": "From چای (čāy /čây, “tea”) + ـبر (bar, “carrier”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%DB%8C%E2%80%8C%D8%A8%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

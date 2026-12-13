@@ -1,0 +1,28 @@
+{
+  "id": "کرکت",
+  "headword": "کرکت",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "krikit",
+    "ipa": "[kɾɪ.kʰɪt̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cricket (game)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately borrowed from English cricket, probably via Urdu کْرِکِٹ (krikiṭ).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%DA%A9%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

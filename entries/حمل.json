@@ -1,0 +1,27 @@
+{
+  "id": "حمل",
+  "headword": "حمل",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "hamal"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Hamal, the first month of the solar Persian calendar."
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic حَمَل (ḥamal).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AD%D9%85%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

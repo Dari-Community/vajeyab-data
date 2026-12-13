@@ -1,0 +1,28 @@
+{
+  "id": "نزده",
+  "headword": "نزده",
+  "partOfSpeech": "numeral",
+  "pronunciation": {
+    "dari": "nuzdah",
+    "ipa": "[nʊz.d̪äʱ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari standard spelling of نوزده (nineteen)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Derived from Classical Persian نوزده (nūzdah, nuwazdah)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%86%D8%B2%D8%AF%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

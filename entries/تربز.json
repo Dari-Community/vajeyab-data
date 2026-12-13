@@ -1,0 +1,32 @@
+{
+  "id": "تربز",
+  "headword": "تربز",
+  "variants": [
+    "تربزه",
+    "تربوز",
+    "تربوزه"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tarboz"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "watermelon"
+        ]
+      }
+    }
+  ],
+  "etymology": "Possibly a metathesized and zetacized derivative of Sanskrit त्रपुस (trapusa, “colocynth fruit”) (compare خَربُز (xarboz)).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%A8%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

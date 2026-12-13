@@ -1,0 +1,27 @@
+{
+  "id": "چتل",
+  "headword": "چتل",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "čatal",
+    "ipa": "[t͡ʃʰä.t̪ʰál]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dirty, unclean"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%AA%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

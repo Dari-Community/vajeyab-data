@@ -1,0 +1,26 @@
+{
+  "id": "سلواکیا",
+  "headword": "سلواکیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "ipa": "[s(ɪ).loː.wɑː.kʰi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Slovakia (a country in Central Europe; capital: Bratislava)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D9%84%D9%88%D8%A7%DA%A9%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

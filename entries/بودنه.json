@@ -1,0 +1,37 @@
+{
+  "id": "بودنه",
+  "headword": "بودنه",
+  "variants": [
+    "بیدانه"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bōdana",
+    "ipa": "[boː.d̪ä.ná]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "quail"
+        ]
+      },
+      "examples": [
+        {
+          "text": "تخم بودنه",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Ultimately from Proto-Mongolic *bödene, via a Turkic source. Compare Kazakh бөдене (bödene), Tatar бүдәнә (büdänä), Uyghur بودۇنە (bodune), Uzbek bedana, boʻdana, Turkmen bedene. Largely displaced Classical Persian وَرْتِیج (wartīj) in the eastern dialects of Persian, while the Turkic borrowing بلدرچین (belderčin) has displaced it in the western ones.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%AF%D9%86%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

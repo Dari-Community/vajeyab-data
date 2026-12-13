@@ -1,0 +1,28 @@
+{
+  "id": "دکشنری",
+  "headword": "دکشنری",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "dikšinarī",
+    "ipa": "[d̪ɪk.ʃɪ.nä.ɾiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dictionary"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *deyḱ-\nProto-Indo-European *-eti\nProto-Indo-European *déyḱeti\nProto-Italic *deikō\nLatin dīcō\nProto-Indo-European *-tis\nProto-Indo-European *-Hō\nProto-Indo-European *-tiHō\nProto-Italic *-tiō\nLatin -tiō\nLatin dictiō\nProto-Indo-European *-eh₂\nProto-Indo-European *-os?\nProto-Indo-European *-o-\nProto-Indo-European *-so-\nProto-Indo-European *-eh₂so-\nProto-Indo-European *-yós\nProto-Indo-European *-eh₂s(i)yós\nProto-Italic *-āsijos\nProto-Italic *-āsios\nLatin -āriusnom.\nLatin -ārium\n▲\nLatin dictiō\n▲\nLatin -āriusnom.\nLatin -ārius\nLatin dictiōnārius?\nMedieval Latin dictiōnāriumlbor.\nMiddle English dixionare\nEnglish dictionarybor.\nPersian دکشنری\nBorrowed from English dictionary. Doublet of Iranian Persian دیکسیونر (diksyoner).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%DA%A9%D8%B4%D9%86%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

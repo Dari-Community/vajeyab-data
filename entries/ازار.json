@@ -1,0 +1,31 @@
+{
+  "id": "ازار",
+  "headword": "ازار",
+  "variants": [
+    "ایزار"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "izār",
+    "ipa": "[ʔɪ.zɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "trousers"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic إِزَار (ʔizār).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D8%B2%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

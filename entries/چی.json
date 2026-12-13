@@ -1,0 +1,37 @@
+{
+  "id": "چی",
+  "headword": "چی",
+  "variants": [
+    "چه"
+  ],
+  "partOfSpeech": "pronoun",
+  "pronunciation": {
+    "dari": "či",
+    "ipa": "[t͡ʃʰiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "what?"
+        ]
+      },
+      "examples": [
+        {
+          "text": "دربارهٔ هر چی فکر کرده بودم، دربارهٔ مردن فکر نکرده بودم.",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "From Middle Persian 𐭬𐭤 (čē [ME], “what, which”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "میده-2",
+  "headword": "میده",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "mayda",
+    "ipa": "[mäj.d̪á]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "broken, shattered"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "smashed, crushed"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "ground (up), pulverised"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "small, fine"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D8%AF%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

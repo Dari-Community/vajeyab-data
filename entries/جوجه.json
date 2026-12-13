@@ -1,0 +1,42 @@
+{
+  "id": "جوجه",
+  "headword": "جوجه",
+  "variants": [
+    "چوجه",
+    "چوژه",
+    "چوزه",
+    "چوچه",
+    "چوری",
+    "جیجه"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "juje",
+    "ipa": "[d͡ʒuː.d͡ʒá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cub, young"
+        ]
+      },
+      "examples": [
+        {
+          "text": "چوچه پاندا (Dari)",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Probably from Sogdian [script needed] (cwzʾkk /⁠čužăk⁠/, “chick”). Compare the related Turkish civciv (“chick”), which could be imitative.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D8%AC%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

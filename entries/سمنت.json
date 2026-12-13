@@ -1,0 +1,35 @@
+{
+  "id": "سمنت",
+  "headword": "سمنت",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "simint",
+    "ipa": "[sɪ.mɪn̪t̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cement (powdered substance)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "cement (resulting paste or rock)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *kh₂eyd-\nProto-Indo-European *-eti\nProto-Indo-European *kh₂éydeti\nProto-Italic *kaidō\nLatin caedō\nProto-Indo-European *-mn̥\nProto-Indo-European *-mn̥tom\nProto-Italic *-mentom\nLatin -mentum\nLatin caementum\nOld French cimentbor.\nMiddle English syment\nEnglish cementbor.\n▲\nTajik семент (sement)influ.\nPersian سمنت Borrowed from English cement. Possibly influenced by Tajik семент (sement), from Russian цеме́нт (cemént).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D9%86%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "جاروب",
+  "headword": "جاروب",
+  "variants": [
+    "جارو"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jârub",
+    "ipa": "[d͡ʒɑː.ɾúːb]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "vacuum"
+        ]
+      }
+    }
+  ],
+  "etymology": "Middle Persian [Book Pahlavi needed] (gywʼk'-rōb /⁠gyāg-rōb⁠/, “broom”). By surface analysis, جا (jâ, “place”) + روب (rub, present stem of روبیدن (rubidan, “to sweep”)). Unrelated to Hindi झाड़ू (jhāṛū) / Urdu جھاڑُو (jhāṛū).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D8%B1%D9%88%D8%A8#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

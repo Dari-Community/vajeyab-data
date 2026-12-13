@@ -1,0 +1,32 @@
+{
+  "id": "کیک",
+  "headword": "کیک",
+  "variants": [
+    "کچک",
+    "گیک"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kayk",
+    "ipa": "[kʰäjk]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "flea"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian [Book Pahlavi needed] (kdyk' /⁠kayk⁠/), 𐫐𐫏𐫐 (kyk /⁠kayk⁠/), from Proto-Iranian *kā́ykiH. Compare Semnani کیگ (keyg, “flea”), Northern Kurdish kêç (“flea”), Talysh kek (“flea”), Zazaki kekı (“flea”), Central Kurdish کێچ (kêç, “flea”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

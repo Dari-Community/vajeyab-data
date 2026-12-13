@@ -1,0 +1,33 @@
+{
+  "id": "او",
+  "headword": "او",
+  "variants": [
+    "اورا",
+    "اوی"
+  ],
+  "partOfSpeech": "pronoun",
+  "pronunciation": {
+    "dari": "u",
+    "ipa": "[ʔoː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "colloquial form of آن (ân, “it”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian [Book Pahlavi needed] (OLE), 𐭥𐭫𐭤 (ʿlh), 𐫀𐫇𐫏 (ʾwy /⁠ōy⁠/, “he; she; that”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

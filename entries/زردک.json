@@ -1,0 +1,31 @@
+{
+  "id": "زردک",
+  "headword": "زردک",
+  "variants": [
+    "زرده"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "zardak",
+    "ipa": "[zäɾ.d̪ák]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "carrot"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nMiddle Persian 𐭦𐭫𐭲𐭠 (zlt' /⁠zard⁠/)\nPersian زرد (zard)\nMiddle Persian 𐭪 (k /⁠-ak⁠/)\nPersian ـک (-ak)\nPersian زردک\nFrom زرد (zard, “yellow”) + ـک (-ak, “diminutive suffix”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%AF%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

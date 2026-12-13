@@ -1,0 +1,28 @@
+{
+  "id": "چاینک",
+  "headword": "چاینک",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čāynak",
+    "ipa": "[t͡ʃʰɑːj.nák]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "teapot (a vessel for brewing and serving tea, typically with a handle and spout)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Russian ча́йник (čájnik). In Dari, the final syllable ـِک (-ik) was reinterpreted as the much more common ـَک (-ak).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%DB%8C%D9%86%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

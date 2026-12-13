@@ -1,0 +1,28 @@
+{
+  "id": "چای صبح",
+  "headword": "چای صبح",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čāy-i subh",
+    "ipa": "[t͡ʃʰɑː.jɪ sʊbʰ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "breakfast (first meal of the day)"
+        ]
+      }
+    }
+  ],
+  "etymology": "From چَای (čāy, “tea”) + صُبْح (subh, “morning”), literally “morning tea”.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%DB%8C%20%D8%B5%D8%A8%D8%AD#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

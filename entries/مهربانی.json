@@ -1,0 +1,24 @@
+{
+  "id": "مهربانی",
+  "headword": "مهربانی",
+  "senses": [
+    {
+      "definition": "نرمی و محبت در رفتار با دیگران؛ نیک‌خواهی.",
+      "domain": "emotion",
+      "examples": [
+        {
+          "text": "مهربانی، جهان را جای بهتری می‌سازد.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

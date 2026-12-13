@@ -1,0 +1,35 @@
+{
+  "id": "فاکولته",
+  "headword": "فاکولته",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "fākōlta",
+    "ipa": "[fɑː.kʰoːl̪.t̪ʰä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "faculty, staff (of a university or college)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "college, university"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from French faculté. While associated with Dari, the term was likely borrowed via Iranian Persian based on the reinterpretation of a final /e/ as a short /a/.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%81%D8%A7%DA%A9%D9%88%D9%84%D8%AA%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

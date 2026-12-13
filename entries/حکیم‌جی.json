@@ -1,0 +1,31 @@
+{
+  "id": "حکیم‌جی",
+  "headword": "حکیم‌جی",
+  "variants": [
+    "حکیمجی",
+    "حکیم جی"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "hakīm-jī"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "witch doctor, shaman"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani हकीम जी (hakīm jī) / حَکِیم جی (hakīm jī). By surface analysis, حکیم (hakīm, “doctor”) + جی (jī, honorific particle).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AD%DA%A9%DB%8C%D9%85%E2%80%8C%D8%AC%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

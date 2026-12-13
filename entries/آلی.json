@@ -1,0 +1,26 @@
+{
+  "id": "آلی",
+  "headword": "آلی",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "ālē"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "pronunciation spelling of حالا, representing Kabuli Persian"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D9%84%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "کاکا",
+  "headword": "کاکا",
+  "variants": [
+    "کاکو",
+    "کا"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kākā",
+    "ipa": "[kʰɑː.kʰɑː(j)]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "paternal uncle"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "uncle (title)"
+        ]
+      }
+    }
+  ],
+  "etymology": "An Indo-Aryan borrowing, ultimately from Proto-Middle Indo-Aryan *𑀓𑀸𑀓𑁆𑀓 (*kākka), itself a Dravidian borrowing. Likely via Hindustani काका / کاکا (kākā).\nAkin to Baluchi کاکا and Pashto کاکا (kākā). All meaning paternal uncle or an older male.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%DA%A9%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

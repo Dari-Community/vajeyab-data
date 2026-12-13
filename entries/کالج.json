@@ -1,0 +1,28 @@
+{
+  "id": "کالج",
+  "headword": "کالج",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kâlij",
+    "ipa": "[kʰɑː.lɪd͡ʒ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "college"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately Borrowed from English college likely borrowed through intermediary languages such as Pashto or Urdu کالج",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%84%D8%AC#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

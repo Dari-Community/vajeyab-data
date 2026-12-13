@@ -1,0 +1,28 @@
+{
+  "id": "هی",
+  "headword": "هی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "hē",
+    "ipa": "[heː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Name of the thirty-first letter of the Persian alphabet ه."
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic هاء (hāʔ) with vowel shift due to imala",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "لیکن",
+  "headword": "لیکن",
+  "variants": [
+    "لاکن",
+    "لکن"
+  ],
+  "partOfSpeech": "conjunction",
+  "pronunciation": {
+    "dari": "lēkin",
+    "ipa": "[leː.kʰɪ́n]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "but, however"
+        ]
+      },
+      "examples": [
+        {
+          "text": "عشق در عالم معنی ست نهالی شاداب خوش نهالی ست و لیکن ثمرش جز غم نیست",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "only"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic لٰكِنْ (lākin, “but”) (with the long vowel shifted by imāla). Compare Classical Persian ایمِنْ (ēmin) and بَلی (balē), from Arabic آمِنْ (ʔāmin) and بَلَى (balā).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%84%DB%8C%DA%A9%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

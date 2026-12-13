@@ -1,0 +1,29 @@
+{
+  "id": "چپ",
+  "headword": "چپ",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "čup",
+    "ipa": "[t͡ʃʰʊp]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "quiet, silent"
+        ]
+      }
+    }
+  ],
+  "etymology": "Likely onomatopoeic. Akin to Pashto چپ, and Hindustani چُپ (cup) / चुप (cup).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D9%BE#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

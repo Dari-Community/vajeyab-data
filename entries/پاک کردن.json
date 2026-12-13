@@ -1,0 +1,27 @@
+{
+  "id": "پاک کردن",
+  "headword": "پاک کردن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "pâk kardan"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to clean"
+        ]
+      }
+    }
+  ],
+  "etymology": "پاک + کردن",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%DA%A9%20%DA%A9%D8%B1%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

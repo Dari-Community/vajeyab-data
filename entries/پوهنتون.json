@@ -1,0 +1,34 @@
+{
+  "id": "پوهنتون",
+  "headword": "پوهنتون",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pōhantūn",
+    "ipa": "[pʰoː.ɦän̪.t̪ʰúːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "university"
+        ]
+      },
+      "examples": [
+        {
+          "text": "پوهنتون کابل",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Borrowed from Pashto پوهنتون (pohantún).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D9%88%D9%87%D9%86%D8%AA%D9%88%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

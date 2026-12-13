@@ -1,0 +1,28 @@
+{
+  "id": "مالیزیا",
+  "headword": "مالیزیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "mālēziyā",
+    "ipa": "[mɑː.leː.zi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Malaysia (a country in Southeast Asia)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Malaysia.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%84%DB%8C%D8%B2%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

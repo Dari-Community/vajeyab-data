@@ -1,0 +1,28 @@
+{
+  "id": "عیسوی",
+  "headword": "عیسوی",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "īsawī",
+    "ipa": "[ʔiː.sä.wíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Christian"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic عِيسَوِيّ (ʕīsawiyy).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B9%DB%8C%D8%B3%D9%88%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

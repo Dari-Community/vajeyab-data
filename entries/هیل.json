@@ -1,0 +1,35 @@
+{
+  "id": "هیل",
+  "headword": "هیل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "hēl",
+    "ipa": "[heːl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cardamom (Seed of Elettaria cardamomum, used as a medicine and spice, especially in curry powder)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "cardamom (an herb, native to India (Elettaria cardamomum))"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-South Dravidian *ēlV-der.\nSouth Dravidianbor.\nSanskrit एला (elā)bor.\nPersian هیل\nBorrowed from Sanskrit एला (elā), borrowed from a South Dravidian language, from Proto-South Dravidian *ēlV- (“cardamom”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%DB%8C%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

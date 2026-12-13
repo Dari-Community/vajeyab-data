@@ -1,0 +1,28 @@
+{
+  "id": "نیمروز",
+  "headword": "نیمروز",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "nīmrōz",
+    "ipa": "[niːm.ɾóːz]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "noon, midday"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian nymrwc (nēmrōz, “south, midday”). By surface analysis, نیم (nīm /nim) + روز (rōz /ruz), literally “half day”. Compare Parthian nymrwc (nēmrož, “south”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%86%DB%8C%D9%85%D8%B1%D9%88%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

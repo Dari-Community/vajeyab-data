@@ -1,0 +1,28 @@
+{
+  "id": "دروازه",
+  "headword": "دروازه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "darwāza",
+    "ipa": "[d̪äɾ.wɑː.zä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "door"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *dʰwer-der.\nOld Persian 𐎯𐎺𐎼𐎹𐎠 (du-v-r-y-a)\nMiddle Persian 𐫅𐫡 (dr /⁠dar⁠/)\nPersian دَر?\nMiddle Persian 𐫀𐫁𐫀𐫝 (ʾbʾc)\nPersian وَاز?\nPersian دروازه\nHas been explained as coming from در (dar, “door”) + واز (wāz, “open”), with the later word واز (wāz) (Archaic in Iranian Persian) coming from Middle Persian 𐫀𐫁𐫀𐫝 (ʾbʾc /⁠abāz⁠/, “back, again, re-”).\nThough it may have other origins, compare similar words in Semitic: Akkadian 𒉣𒇬 (tarbāṣu, “cowshed; courtyard”), Aramaic תַּרְחִּיצָא (tarbīṣā) / תַּרְחָּצָא (ṭarbāṣā) / ܬܰܪܒܳܨܳܐ (ṭarbāṣā, “courtyard”), Ugaritic 𐎚𐎗𐎁𐎕 (trbṣ, “stable”), which is a formation that belongs to the Proto-Semitic verb *rabaṣ́- used for the sitting of an animal, on which root see Arabic ر ب ض (r b ḍ).\nPossibly connected to Middle Persian [Book Pahlavi needed] (dlpʾs /⁠darbās⁠/, “palace”) and the Iranian borrowings: Old Armenian դարպաս (darpas), դարապաս (darapas), Georgian დარბაზი (darbazi, “palace”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

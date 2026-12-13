@@ -1,0 +1,28 @@
+{
+  "id": "جلیبی",
+  "headword": "جلیبی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jalēbī",
+    "ipa": "[d͡ʒä.leː.bíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "jalebi"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani جَلیبِی / जलेबी (jalebī).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%84%DB%8C%D8%A8%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

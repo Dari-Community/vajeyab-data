@@ -1,0 +1,28 @@
+{
+  "id": "پکه دستی",
+  "headword": "پکه دستی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "paka dastî",
+    "ipa": "[pʰä.kʰä d̪äs.t̪ʰiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "hand fan"
+        ]
+      }
+    }
+  ],
+  "etymology": "From پکه (paka, “fan”) + دستی (dasti, “hand”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%DA%A9%D9%87%20%D8%AF%D8%B3%D8%AA%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

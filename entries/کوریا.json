@@ -1,0 +1,37 @@
+{
+  "id": "کوریا",
+  "headword": "کوریا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "kōriyā",
+    "ipa": "[kʰoː.ɾi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Korea (a geographic region in East Asia, consisting of two countries, commonly known as South Korea and North Korea; formerly a single country)",
+          "North Korea"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Korea (a geographic region in East Asia, consisting of two countries, commonly known as South Korea and North Korea; formerly a single country)",
+          "South Korea"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Korea, from Sino-Korean 고려(高麗) (Goryeo).\nAkin to Pashto and Urdu کوریا (koryā)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D8%B1%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

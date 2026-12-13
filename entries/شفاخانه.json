@@ -1,0 +1,28 @@
+{
+  "id": "شفاخانه",
+  "headword": "شفاخانه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "šifāxāna",
+    "ipa": "[ʃä.fɑː.xɑː.ná]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "hospital"
+        ]
+      }
+    }
+  ],
+  "etymology": "From شفاء (šifā /šafâ, “healing”) + ـخانه (xāna /xâne, “house of”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%D9%81%D8%A7%D8%AE%D8%A7%D9%86%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

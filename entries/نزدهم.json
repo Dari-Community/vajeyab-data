@@ -1,0 +1,28 @@
+{
+  "id": "نزدهم",
+  "headword": "نزدهم",
+  "partOfSpeech": "numeral",
+  "pronunciation": {
+    "dari": "nuzdahum",
+    "ipa": "[nʊz.d̪ä.ɦʊm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari standard spelling of نوزدهم (nineteen)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Derived from Classical Persian نوزدهم (nūzdahum, nuwazdahum)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%86%D8%B2%D8%AF%D9%87%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

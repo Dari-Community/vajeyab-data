@@ -1,0 +1,28 @@
+{
+  "id": "آیس کریم",
+  "headword": "آیس کریم",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "āys kirīm",
+    "ipa": "[ʔɑːjs kʰɪ.ɾiːm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "icecream"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English ice cream",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%DB%8C%D8%B3%20%DA%A9%D8%B1%DB%8C%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "هندواروپائی‌شناس",
+  "headword": "هندواروپائی‌شناس",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "hindu-urūpā'ī-šinās",
+    "ipa": "[hɪn̪.d̪ʊ.ʔʊ.ɾuː.pʰɑː.ʔiː.ʃɪ.nɑːs]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Indo-Europeanist"
+        ]
+      }
+    }
+  ],
+  "etymology": "From هندواروپائی (hindu-urūpā'ī, “Indo-European”) + ـشناس (-šinās).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%D9%86%D8%AF%D9%88%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%D8%A6%DB%8C%E2%80%8C%D8%B4%D9%86%D8%A7%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

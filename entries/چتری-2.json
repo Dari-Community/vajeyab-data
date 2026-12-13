@@ -1,0 +1,36 @@
+{
+  "id": "چتری-2",
+  "headword": "چتری",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "čatri",
+    "ipa": "[t͡ʃʰät̪.ɾíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "umbelliferous"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "umbellate"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Classical Persian چتر (čatr) + ـی (-ī, adjectival suffix).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%AA%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

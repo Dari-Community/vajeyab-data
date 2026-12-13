@@ -1,0 +1,29 @@
+{
+  "id": "ششتن-2",
+  "headword": "ششتن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "šoštan",
+    "ipa": "[ʃʊʃ.t̪ʰán]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dialectal form of شستن (šostan, “to wash”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "See also: شستن\nSee the etymology of the corresponding lemma form.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%D8%B4%D8%AA%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

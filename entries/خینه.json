@@ -1,0 +1,34 @@
+{
+  "id": "خینه",
+  "headword": "خینه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "xīna",
+    "ipa": "[xiː.ná]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "colloquial Dari form of حنا (hinā /henâ, “henna”)"
+        ]
+      },
+      "examples": [
+        {
+          "text": "از اشکهای یخزده آیینه ساخته از خون دیده و دل خود خینه ساخته",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "See the etymology of the corresponding lemma form.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%DB%8C%D9%86%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

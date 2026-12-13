@@ -1,0 +1,41 @@
+{
+  "id": "خلاص کردن",
+  "headword": "خلاص کردن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "xalâs kardan",
+    "ipa": "[xä.lɑ́ːs kʰäɾ.d̪án]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to finish, to complete"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "to stop, to end"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "to deplete, to finish"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%D9%84%D8%A7%D8%B5%20%DA%A9%D8%B1%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

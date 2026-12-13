@@ -1,0 +1,44 @@
+{
+  "id": "کندز",
+  "headword": "کندز",
+  "variants": [
+    "کندوز",
+    "قندوز"
+  ],
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "kunduz",
+    "ipa": "[kʰʊn̪.d̪ʊ́z]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Kunduz (a city in Afghanistan)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Kunduz (a province of Afghanistan)"
+        ]
+      },
+      "examples": [
+        {
+          "text": "ولایت کندز",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%86%D8%AF%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

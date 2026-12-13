@@ -1,0 +1,28 @@
+{
+  "id": "دالر",
+  "headword": "دالر",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "dālar",
+    "ipa": "[d̪ɑː.láɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dollar"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English dollar",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D9%84%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

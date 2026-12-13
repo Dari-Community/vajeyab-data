@@ -1,0 +1,35 @@
+{
+  "id": "دبل",
+  "headword": "دبل",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "dabal",
+    "ipa": "[d̪ä.bál]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "double, twofold"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "thick, heavy, substantial"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Pashto ډبل (ḍabál), from Hindustani ڈَبَل (ḍabal) / डबल (ḍabal), from English double. Doublet of دوبل (dubl).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D8%A8%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

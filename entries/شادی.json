@@ -1,0 +1,28 @@
+{
+  "id": "شادی",
+  "headword": "شادی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "šādī",
+    "ipa": "[ʃɑː.d̪iː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "monkey, ape"
+        ]
+      }
+    }
+  ],
+  "etymology": "From the meaning above.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%AF%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "هنگ",
+  "headword": "هنگ",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "hang"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a regiment"
+        ]
+      }
+    }
+  ],
+  "etymology": "Back-formation from سرهنگ (sarhang, “colonel”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%D9%86%DA%AF#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

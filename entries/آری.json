@@ -1,0 +1,28 @@
+{
+  "id": "آری",
+  "headword": "آری",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "ārē",
+    "ipa": "[ɑ́ː.ɾeː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "yes"
+        ]
+      }
+    }
+  ],
+  "etymology": "Possibly inherited from Middle Persian [script needed] (ʾywl /⁠ēwar⁠/, “certainly, assuredly”), from Old Persian [script needed] (adi-var, “in truth, indeed”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

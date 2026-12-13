@@ -1,0 +1,31 @@
+name: پیشنهاد واژهٔ نو
+description: واژه‌ای را که در واژه‌یاب نیست پیشنهاد کنید
+labels: ["new-word"]
+body:
+  - type: input
+    id: word
+    attributes:
+      label: واژه
+      placeholder: مثلاً چاینک
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: معنا به دری
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: یک جملهٔ نمونه
+  - type: input
+    id: region
+    attributes:
+      label: کجا به کار می‌رود؟
+      placeholder: کابل، هرات، هزاره‌جات، همه‌جا...
+  - type: input
+    id: source
+    attributes:
+      label: منبع (اختیاری)
+      description: کتاب یا وب‌سایتی که این واژه در آن آمده است. از فرهنگ‌های دارای حق نشر متن کپی نکنید.

@@ -1,0 +1,28 @@
+{
+  "id": "آم",
+  "headword": "آم",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "ām",
+    "ipa": "[ʔɑːm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "mango"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani आम / آم (ām).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

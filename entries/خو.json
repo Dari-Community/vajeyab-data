@@ -1,0 +1,28 @@
+{
+  "id": "خو",
+  "headword": "خو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "xaw",
+    "ipa": "[xäw]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dialectal form of خواب (xwāb /xâb, “dream, sleep”)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

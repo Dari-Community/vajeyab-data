@@ -1,0 +1,28 @@
+{
+  "id": "دسمبر",
+  "headword": "دسمبر",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "disimbar",
+    "ipa": "[d̪ɪ.sɪm.báɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "December"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *déḱm̥\nProto-Italic *dekəm\nLatin decem\nLatin December\nLatin decembremlbor.\nOld French decembrebor.\nMiddle English December\nEnglish Decemberbor.\nPersian دسمبر\nBorrowed from English December.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D8%B3%D9%85%D8%A8%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

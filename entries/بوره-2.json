@@ -1,0 +1,29 @@
+{
+  "id": "بوره-2",
+  "headword": "بوره",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bōra",
+    "ipa": "[boː.ɾá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "sugar"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian [Book Pahlavi needed] (bwlk' /⁠*bōrag⁠/), a term merely suffixed from the adjective [Book Pahlavi needed] (bwl /⁠bōr⁠/) becoming modern بور (bur, “red, bay; blond”) by reason that borax, traded as tincal in its crude state and of but scarce natural deposits, before the modern production by means of induced chemical reaction, was obtained by dint of evaporation from certain lagoons in which it was dissolved with impurities.\nFor the formation of the Middle Iranian term compare Middle Persian [Book Pahlavi needed] (*bwlyk' /⁠bōrīg⁠/) behind بوری (buri, “blond”), and for its presence Old Armenian բորակ (borak), բարակ (barak), Georgian ბორაკი (boraḳi), Classical Syriac ܒܽܘܪܟܳܐ (burkā), ܒܘܿܪܩܵܐ (bōrqā), Arabic بَوْرَق (bawraq).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%B1%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

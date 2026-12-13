@@ -1,0 +1,39 @@
+{
+  "id": "کلگی",
+  "headword": "کلگی",
+  "partOfSpeech": "determiner",
+  "pronunciation": {
+    "dari": "kullagī",
+    "ipa": "[kʰʊl.lä.ɡíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "all (every last one)"
+        ]
+      },
+      "examples": [
+        {
+          "text": "عید فطررا بر کلگیتان تبریک میگویم",
+          "source": "enwiktionary"
+        },
+        {
+          "text": "سلام به کلگی تان انشالله که جور صحت و سلامت باشین!",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Uncertain. By surface analysis کُلّ (kull) + ـگِی (-gī). However, گِی (gī) is typically only added onto words ending in ـَه (-a), and a noun کُلَّه (kulla) is not attested.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%DA%AF%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

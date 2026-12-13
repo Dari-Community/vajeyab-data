@@ -1,0 +1,31 @@
+{
+  "id": "نان",
+  "headword": "نان",
+  "variants": [
+    "نون"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "nān",
+    "ipa": "[nɑːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "any food"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian LHMA (nān, “bread, food”), from Old Persian, from Proto-Iranian *nagna- (“naked bread (bread that was baked without ash)”) (antonym: *nikāna- \"buried bread (bread that was baked in ash)\".\nCompare Sogdian [script needed] (nγn- /⁠naγn⁠/, “bread”), Manichaean Parthian ngn (naγn), Khotanese [script needed] (nāṃji), Northern Kurdish nan, Zazaki nan, Central Kurdish نان (nan), Northern Luri نۆ (nø), Baluchi نگن (nagan), Pashto نغن (naγan), Laki نان (nan), Natanzi نون (nun), Gurani [script needed] (nāna), [script needed] (nān, “bread, food”), Sanskrit नग्नहु (nagnahu), and possibly the Old Armenian loanword նկան (nkan).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

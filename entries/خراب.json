@@ -1,0 +1,37 @@
+{
+  "id": "خراب",
+  "headword": "خراب",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "xarâb",
+    "ipa": "[xä.ɾɑ́ːb]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "not good:",
+          "bad, horrible, unpleasant"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "not good:",
+          "dud, out of order (broken machine, bomb, etc)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic خَرَاب (ḵarāb).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%D8%B1%D8%A7%D8%A8#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

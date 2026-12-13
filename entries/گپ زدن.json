@@ -1,0 +1,28 @@
+{
+  "id": "گپ زدن",
+  "headword": "گپ زدن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "gap zadan",
+    "ipa": "[ɡäp zä.d̪án]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to talk; to speak"
+        ]
+      }
+    }
+  ],
+  "etymology": "From گپ (gap, “talk”) + زدن (zadan, “to beat”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%AF%D9%BE%20%D8%B2%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

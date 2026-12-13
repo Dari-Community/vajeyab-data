@@ -1,0 +1,29 @@
+{
+  "id": "صباح-2",
+  "headword": "صباح",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "sabāh",
+    "ipa": "[sä.bɑːʱ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "tomorrow"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic صَبَاح (ṣabāḥ).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B5%D8%A8%D8%A7%D8%AD#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

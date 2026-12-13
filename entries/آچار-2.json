@@ -1,0 +1,29 @@
+{
+  "id": "آچار-2",
+  "headword": "آچار",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "âčâr",
+    "ipa": "[ʔɑː.t͡ʃʰɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "spanner"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Azerbaijani açar.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%DA%86%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

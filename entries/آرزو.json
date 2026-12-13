@@ -1,0 +1,24 @@
+{
+  "id": "آرزو",
+  "headword": "آرزو",
+  "senses": [
+    {
+      "definition": "خواسته و امیدی که انسان در دل می‌پرورد.",
+      "domain": "emotion",
+      "examples": [
+        {
+          "text": "آرزویش دیدن یک افغانستان آباد بود.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

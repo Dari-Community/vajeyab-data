@@ -1,0 +1,31 @@
+{
+  "id": "تیزاب",
+  "headword": "تیزاب",
+  "variants": [
+    "تیزآب"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "têzâb",
+    "ipa": "[t̪ʰeː.zɑ́ːb]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "acid"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nPersian تیز (tēz)\nProto-Indo-European *h₂ep-der.\nProto-Indo-Iranian *Hā́ps\nProto-Iranian *Hā́fš\nOld Persian 𐎠𐎱𐎡𐎹𐎠 (a-p-i-y-a)\nMiddle Persian ʾp̄\nPersian آب (āb)\nPersian تیزاب\nFrom تیز (tēz) + آب (āb).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%DB%8C%D8%B2%D8%A7%D8%A8#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "کمونیزم",
+  "headword": "کمونیزم",
+  "variants": [
+    "کمونزم"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kamōnīzm",
+    "ipa": "[kʰä.moː.niːzm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "communism"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English communism or Russian коммунизм (kommunizm).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%85%D9%88%D9%86%DB%8C%D8%B2%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

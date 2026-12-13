@@ -1,0 +1,48 @@
+{
+  "id": "جنتری",
+  "headword": "جنتری",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jantarī",
+    "ipa": "[d͡ʒän̪.t̪ʰä.ɾíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "calendar, almanac (system by which time is divided)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "calendar (document containing dates)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "calendar, schedule (list of planned events)"
+        ]
+      },
+      "examples": [
+        {
+          "text": "رزاق ممرک، مربی تیم ملی فتبال، گفت: «ما با مشکلات خیلی جدی مواجه شدیم در ارتباط با پیشبرد برنامههای که فدراسیون روی دست داشت مطابق به جنتری کاری سالانه خودش. از شرکت تیمهای ملی ما در مسابقات آسیاسی و همچنان پیشبرد برنامههای آموزشی و مسابقات داخلی.»",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Uncertain, but probably borrowed from Pashto جنتري (jantarī), from Hindustani جَنْتْرِی / जंतरी (jantrī) (used prior to the partition of India, now archaic), from Sanskrit यन्त्र (yantra). Doublet of جندره (jandara /jandare).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%86%D8%AA%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

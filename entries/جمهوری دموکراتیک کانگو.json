@@ -1,0 +1,27 @@
+{
+  "id": "جمهوری دموکراتیک کانگو",
+  "headword": "جمهوری دموکراتیک کانگو",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "jumhūrī-yi dimōkrātīk-i kāngō",
+    "ipa": "[d͡ʒʊm.huː.ɾí.jɪ d̪ɪ.moːk.ɾɑː.t̪ʰíː.kʰɪ kʰɑːŋ.ɡóː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Democratic Republic of the Congo (a country in Africa)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C%20%D8%AF%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%AA%DB%8C%DA%A9%20%DA%A9%D8%A7%D9%86%DA%AF%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

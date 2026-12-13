@@ -1,0 +1,24 @@
+{
+  "id": "دوستی",
+  "headword": "دوستی",
+  "senses": [
+    {
+      "definition": "پیوند صمیمانه و همراه با اعتماد میان آدم‌ها.",
+      "domain": "life",
+      "examples": [
+        {
+          "text": "دوستی با صداقت زنده می‌ماند.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

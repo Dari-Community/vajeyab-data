@@ -1,0 +1,28 @@
+{
+  "id": "پارسل",
+  "headword": "پارسل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pārsal",
+    "ipa": "[pʰɑːɾ.säl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "package, parcel"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately from English parcel, possibly via Hindustani पार्सल (pārsal) / پارْسَل (pārsal),",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%D8%B3%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

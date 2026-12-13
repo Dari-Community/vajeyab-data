@@ -1,0 +1,28 @@
+{
+  "id": "پکه",
+  "headword": "پکه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "paka",
+    "ipa": "[pʰä.kʰä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "fan"
+        ]
+      }
+    }
+  ],
+  "etymology": "Derived from Classical Persian پنکه (panka), from Hindi पंखा (paṅkhā) or Punjabi ਪੱਖਾ (pakkhā), ultimately from Sanskrit पक्ष (pakṣá)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%DA%A9%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

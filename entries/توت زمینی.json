@@ -1,0 +1,28 @@
+{
+  "id": "توت زمینی",
+  "headword": "توت زمینی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tūt zamīnī",
+    "ipa": "[t̪ʰuːt̪ zä.miː.níː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "strawberry"
+        ]
+      }
+    }
+  ],
+  "etymology": "تُوت (tūt) + زمِینِی (zamīnī) (Classical transliteration)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%AA%20%D8%B2%D9%85%DB%8C%D9%86%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

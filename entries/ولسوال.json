@@ -1,0 +1,28 @@
+{
+  "id": "ولسوال",
+  "headword": "ولسوال",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "wuluswâl",
+    "ipa": "[wʊ.lʊs.wɑːl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "district governor in Afghanistan"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Pashto ولسوال (wuləswāl).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D8%B3%D9%88%D8%A7%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

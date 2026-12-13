@@ -1,0 +1,23 @@
+{
+  "id": "زنده گی",
+  "headword": "زنده گی",
+  "partOfSpeech": "noun",
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari standard form of زندگی"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B2%D9%86%D8%AF%D9%87%20%DA%AF%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "همدلی",
+  "headword": "همدلی",
+  "senses": [
+    {
+      "definition": "درک احساس و وضعیت دیگران و شریک‌شدن در تجربهٔ آنان.",
+      "domain": "life",
+      "examples": [
+        {
+          "text": "همدلی، نخستین گام دوستی است.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

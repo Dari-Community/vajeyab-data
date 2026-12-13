@@ -1,0 +1,28 @@
+{
+  "id": "بغل",
+  "headword": "بغل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "baġal",
+    "ipa": "[bä.ɣäl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "hug"
+        ]
+      }
+    }
+  ],
+  "etymology": "Cognate with Central Kurdish باخەڵ (baxell), Northern Kurdish paxil (“embrace”), ultimately from Proto-Indo-European *bʰeh₂ǵʰús (“arm”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%BA%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

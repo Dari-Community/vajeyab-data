@@ -1,0 +1,31 @@
+{
+  "id": "دوربین",
+  "headword": "دوربین",
+  "variants": [
+    "دربین"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "dūrbīn",
+    "ipa": "[d̪uːɾ.bíːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "telescope"
+        ]
+      }
+    }
+  ],
+  "etymology": "From دور (dur) + بین (bin). In the sense of a prospective glass, calque of Latin tēlescopum, tēlescopium, transmitted after this device was invented in Europe in the early 17ᵗʰ century by travellers to the East, which however makes it likely that this sense developed in the Ottoman Turkish vocabulary first.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

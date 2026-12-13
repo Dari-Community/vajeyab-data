@@ -1,0 +1,28 @@
+{
+  "id": "ده",
+  "headword": "ده",
+  "partOfSpeech": "preposition",
+  "pronunciation": {
+    "dari": "da",
+    "ipa": "[d̪ä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "colloquial spelling of در (dar, “in, at, within, among”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "See در (dar)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "غوری",
+  "headword": "غوری",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "ġōrī",
+    "ipa": "[ɣoː.ɾiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "platter (tray for serving food)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Unknown.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%BA%D9%88%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

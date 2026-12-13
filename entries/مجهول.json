@@ -1,0 +1,29 @@
+{
+  "id": "مجهول",
+  "headword": "مجهول",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "majhūl",
+    "ipa": "[mäd͡ʒ.húːl]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "majhul (vowel); see مَعْرُوف و مَجْهُول (ma'rūf u majhūl)."
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic مَجْهُول (majhūl).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D9%87%D9%88%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

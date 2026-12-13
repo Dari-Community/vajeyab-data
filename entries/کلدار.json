@@ -1,0 +1,28 @@
+{
+  "id": "کلدار",
+  "headword": "کلدار",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "kaldār",
+    "ipa": "[kʰäl̪.d̪ɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Kaldar (a district of Balkh Province, Afghanistan)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%AF%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

@@ -1,0 +1,28 @@
+{
+  "id": "دیگدان",
+  "headword": "دیگدان",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "dēgdān",
+    "ipa": "[d̪eːɡ.d̪ɑ́ːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "stove"
+        ]
+      }
+    }
+  ],
+  "etymology": "Morphologically from دیگ (dēg /dig, “pot”) + ـدان (-dān /-dân, “holder, container”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%DB%8C%DA%AF%D8%AF%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

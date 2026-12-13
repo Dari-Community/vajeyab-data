@@ -1,0 +1,28 @@
+{
+  "id": "محفل",
+  "headword": "محفل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mahfel",
+    "ipa": "[mäɦ.fɪ́l]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "party, social gathering"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic مَحْفِل (maḥfil, “assembly, congregation”), from the root ح ف ل (ḥ f l).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D9%81%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

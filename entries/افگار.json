@@ -1,0 +1,42 @@
+{
+  "id": "افگار",
+  "headword": "افگار",
+  "variants": [
+    "اَفکار",
+    "اَوکار",
+    "فَکار",
+    "فَگار",
+    "فَگال",
+    "اَوگار"
+  ],
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "afgār",
+    "ipa": "[ʔäf.ɡɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "wounded or hurt"
+        ]
+      },
+      "examples": [
+        {
+          "text": "خوارزمشاه اسب بخواست و بجهد برنشست، اسب تندی کرد از قضای آمده بیفتاد بر جانب افگار و دستش بشکست",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "The present participle of the verb افگاشتن (afgâštan, “to draw off (on skin)”), itself from the root گاشتن (gâštan, “to draw”), hence related to پرگار (pargâr, “a pair of compasses”, literally “what draws around”), نگار (negâr, “mistress, idol, painting”, literally “what draws down”), یادگار (yâdgâr, “memory, history”, literally “what draws to the memory”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%DA%AF%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

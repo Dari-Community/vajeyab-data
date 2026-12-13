@@ -1,0 +1,27 @@
+{
+  "id": "یورگوای",
+  "headword": "یورگوای",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "yûragwây",
+    "ipa": "[juː.ɾá.ˈɡwɑːj]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Uruguay (a country in South America)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DB%8C%D9%88%D8%B1%DA%AF%D9%88%D8%A7%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

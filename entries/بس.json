@@ -1,0 +1,29 @@
+{
+  "id": "بس",
+  "headword": "بس",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "bas",
+    "ipa": "[bäs]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "enough, sufficiently"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian ws (/⁠was⁠/), from Proto-Iranian *was- (“to want, wish”), from Proto-Indo-European *weḱ- (“to wish”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

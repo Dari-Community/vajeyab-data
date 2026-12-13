@@ -1,0 +1,43 @@
+{
+  "id": "خیره-2",
+  "headword": "خیره",
+  "partOfSpeech": "interjection",
+  "pronunciation": {
+    "dari": "xayra",
+    "ipa": "[xáj.ɾä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "it's alright, it's fine"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "don't worry (about it)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "no worries"
+        ]
+      }
+    }
+  ],
+  "etymology": "shortening of خَیْر اَسْت (xayr ast, “it is good”)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%DB%8C%D8%B1%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

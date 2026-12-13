@@ -1,0 +1,29 @@
+{
+  "id": "تکلیف",
+  "headword": "تکلیف",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "taklīf",
+    "ipa": "[t̪ʰäk.liːf]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "troubling, bothering",
+          "trouble, misery, inconvenience"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nArabic كَلَّفَ (kallafa)\nArabic تَكْلِيف (taklīf)bor.\nPersian تکلیف\nBorrowed from Arabic تَكْلِيف (taklīf), from كَلَّفَ (kallafa).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%DA%A9%D9%84%DB%8C%D9%81#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

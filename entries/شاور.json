@@ -1,0 +1,28 @@
+{
+  "id": "شاور",
+  "headword": "شاور",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "šâwar",
+    "ipa": "[ʃɑː.wäɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "shower (bathing)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English shower\nAkin to Urdu شاوَر (śāvar) and Pashto شاور (šāwar), and possibly borrowed through these languages.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D9%88%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

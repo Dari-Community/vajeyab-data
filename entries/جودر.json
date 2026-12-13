@@ -1,0 +1,35 @@
+{
+  "id": "جودر",
+  "headword": "جودر",
+  "variants": [
+    "جودره",
+    "گودر",
+    "گودره",
+    "چاودار",
+    "چودار"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jawdar",
+    "ipa": "[d͡ʒäw.d̪áɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "rye"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Classical Persian جو (jaw, “cereal, barley”) + ـتر (-tar, relational suffix). Originally meaning \"barley-like\".",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D8%AF%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

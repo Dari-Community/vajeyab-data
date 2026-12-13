@@ -1,0 +1,28 @@
+{
+  "id": "با",
+  "headword": "با",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bā",
+    "ipa": "[bɑ́ː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "pronunciation spelling of بها, representing Kabuli and Hazaragi Persian"
+        ]
+      }
+    }
+  ],
+  "etymology": "See the etymology of the corresponding lemma form.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

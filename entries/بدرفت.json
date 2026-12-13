@@ -1,0 +1,38 @@
+{
+  "id": "بدرفت",
+  "headword": "بدرفت",
+  "variants": [
+    "بدررفت"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "badraft",
+    "ipa": "[bäd̪.ɾáft̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "drain, gutter"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "latrine, toilet"
+        ]
+      }
+    }
+  ],
+  "etymology": "Syncopic form of بَدَرْرَفْت (badarraft), from بَدَر رَفْتَن (badar raftan, “to leave”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D8%B1%D9%81%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

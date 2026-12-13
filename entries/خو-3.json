@@ -1,0 +1,29 @@
+{
+  "id": "خو-3",
+  "headword": "خو",
+  "partOfSpeech": "interjection",
+  "pronunciation": {
+    "dari": "xō",
+    "ipa": "[xoː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "okay, OK; alternative form of خب (xub /xob)."
+        ]
+      }
+    }
+  ],
+  "etymology": "Probably a clipping of خوب (xūb).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 3
+}

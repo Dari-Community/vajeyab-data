@@ -1,0 +1,24 @@
+{
+  "id": "دست‌رخ",
+  "headword": "دست‌رخ",
+  "senses": [
+    {
+      "definition": "دستمالی برای پاک‌کردن دست و صورت.",
+      "domain": "everyday",
+      "examples": [
+        {
+          "text": "دست‌رخ را کنار دست‌شویی گذاشتم.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

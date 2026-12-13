@@ -1,0 +1,27 @@
+{
+  "id": "مین",
+  "headword": "مین",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mayn"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alternative form of ماین (“mine (exploding device)”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English mine.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

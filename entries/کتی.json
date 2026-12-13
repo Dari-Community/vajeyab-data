@@ -1,0 +1,45 @@
+{
+  "id": "کتی",
+  "headword": "کتی",
+  "variants": [
+    "قتی"
+  ],
+  "partOfSpeech": "preposition",
+  "pronunciation": {
+    "dari": "katē",
+    "ipa": "[kʰá.t̪ʰeː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "with, by, alongside"
+        ]
+      },
+      "examples": [
+        {
+          "text": "از برنج کتی گوشت میخواهی یا همیالی گشنه نیستی",
+          "source": "enwiktionary"
+        },
+        {
+          "text": "کتی مه بیا",
+          "source": "enwiktionary"
+        },
+        {
+          "text": "کتی از وا موری؟",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Uncertain. Farhadi derives it from کتِ (kat-i) ~ قتِ (qat-i), which would explain the initial stress and how it can be used with از (az). He also links it to Kabuli گت (gat, “together”, adjective), from Pashto ګډ (gaḍ). Some suggest it to be from a Turkic language.\nRelated to Tajik катӣ (kati) ~ қатӣ (qati) and Bukhari kati ~ kəti with the same meaning.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%AA%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

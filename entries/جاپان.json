@@ -1,0 +1,28 @@
+{
+  "id": "جاپان",
+  "headword": "جاپان",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "jāpān",
+    "ipa": "[d͡ʒɑː.pʰɑ́ːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Japan (a country in East Asia)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nHokkien 日本 (Ji̍t-pún)bor.\nMalay Jepangbor.\nPortuguese Japãobor.\n▲\nMalay Jepangbor.\nDutch Japanbor.\nEnglish Japanbor.\n▲\nEnglish Japanbor.\n▲\nEnglish Japanbor.\nUrdu جَاپَان (jāpān)bor.?\nPashto جَاپَان (jāpān)bor.?\n▲\nUrdu جَاپَان (jāpān)bor.?\nPersian جاپان\nBorrowed from English Japan, possibly Pashto جَاپَان (jāpān), or possibly Urdu جَاپَان (jāpān). Doublet of ژَاپُن (žāpun /žâpon), a French borrowing.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D9%BE%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

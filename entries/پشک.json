@@ -1,0 +1,28 @@
+{
+  "id": "پشک",
+  "headword": "پشک",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pišak",
+    "ipa": "[pʰɪ.ʃák]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cat"
+        ]
+      }
+    }
+  ],
+  "etymology": "Compare similar terms such as dialectal Persian پیشی (piši), Uzbek pishak, Gilaki پیچا (pičā) and Pashto پیشو (pišo), Turkish pişik, Baluchi پشی (piši), Kohistani Shina پشی (pušay).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%B4%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

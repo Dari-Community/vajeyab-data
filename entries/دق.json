@@ -1,0 +1,28 @@
+{
+  "id": "دق",
+  "headword": "دق",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "diq",
+    "ipa": "[d̪ɪq]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "unhappy, sad, depressed"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic دِقّ (diqq).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D9%82#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

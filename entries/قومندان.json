@@ -1,0 +1,34 @@
+{
+  "id": "قومندان",
+  "headword": "قومندان",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "qōmandān",
+    "ipa": "[qoː.män̪.d̪ɑːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "commander"
+        ]
+      },
+      "examples": [
+        {
+          "text": "دلیر افغان، عزیز ایران یه کاری کن منم شهید بشم قومندان به آیههای چادر خاکی قرآن لحظه آخری بگم سلام حسین جان",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *ḱe?\nProto-Indo-European *ḱóm\nProto-Italic *kom\nProto-Italic *kom-\nLatin con-\nProto-Indo-European *(s)meh₂-der.\nProto-Italic *manus\nProto-Indo-European *dʰeh₁-\nProto-Indo-European *dʰéh₁tder.\nProto-Italic *-ðō\nProto-Italic *manuðō\nLatin mandō\nLatin commendō\n▲\nLatin mandōinflu.\nLatin commandāre\nOld French comander\nMiddle French commander\nFrench commanderder.\nFrench commandantbor.\nOttoman Turkish قوماندان (komandan)bor.\nPersian قومندان\nBorrowed from Ottoman Turkish قوماندان (komandan). Doublet of synonymous Iranian Persian کُمانْدان (komândân).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D9%85%D9%86%D8%AF%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

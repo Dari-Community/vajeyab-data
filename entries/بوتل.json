@@ -1,0 +1,28 @@
+{
+  "id": "بوتل",
+  "headword": "بوتل",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bōtal",
+    "ipa": "[boː.t̪ʰál]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "bottle"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani बोतल / بوتَل (botal), from Portuguese botelha.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%AA%D9%84#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

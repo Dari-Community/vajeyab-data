@@ -1,0 +1,28 @@
+{
+  "id": "درجن",
+  "headword": "درجن",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "darjan",
+    "ipa": "[d̪äɾ.d͡ʒán]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dozen"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Urdu درجن / Hindi दर्जन (darjan), ultimately from English dozen.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%AC%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

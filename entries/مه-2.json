@@ -1,0 +1,28 @@
+{
+  "id": "مه-2",
+  "headword": "مه",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "/me"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "May"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *méǵh₂sder.?\nLatin Maia\nProto-Indo-European *-ós\nProto-Indo-European *-os\nProto-Indo-European *-ós\nProto-Indo-European *-ós\nProto-Indo-European *-ós\nProto-Indo-European *-ós\nProto-Indo-European *-os\nProto-Italic *-os\nArchaic Latin -os\nLatin -us\nLatin Maius\nOld French mai\nFrench maibor.\nPersian مه\nBorrowed from French mai.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

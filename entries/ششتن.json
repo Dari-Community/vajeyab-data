@@ -1,0 +1,29 @@
+{
+  "id": "ششتن",
+  "headword": "ششتن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "šištan",
+    "ipa": "[ʃɪʃ.t̪ʰán]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "dialectal form of نشستن (“to sit”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Proto-Iranian *híždati (“to sit”), from Proto-Indo-Iranian *síždati (“to be sitting down”), from Proto-Indo-European *sed- (“to sit”).\nCognate with Russian сидеть (sidetʹ), English sit, Sanskrit सीदति (sī́dati, “to sit, to sit down”), Ancient Greek ἵζω (hízō, “to sit, to sit down”), Latin sīdō, Umbrian 𐌔𐌉𐌔𐌈𐌖 (sisθu)",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%D8%B4%D8%AA%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

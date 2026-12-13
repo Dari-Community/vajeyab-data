@@ -1,0 +1,35 @@
+{
+  "id": "آغا",
+  "headword": "آغا",
+  "variants": [
+    "آغای",
+    "آغه",
+    "آغی",
+    "آقا",
+    "آقای"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "āġā",
+    "ipa": "[ʔɑː.ɣɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a term for an older male: grandpa, father, brother"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Turkic. Compare Azerbaijani ağa.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D8%BA%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "یله کردن",
+  "headword": "یله کردن",
+  "variants": [
+    "ایلا کردن"
+  ],
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "yala"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to divorce"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DB%8C%D9%84%D9%87%20%DA%A9%D8%B1%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

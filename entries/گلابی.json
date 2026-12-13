@@ -1,0 +1,28 @@
+{
+  "id": "گلابی",
+  "headword": "گلابی",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "gulābī",
+    "ipa": "[ɡʊ.lɑː.bíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "pink"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *Hwerdʰ-der.?\nProto-Indo-Iranian *(H)wardʰ-\nProto-Iranian *wardah\nOld Persian *vr̥dah\nMiddle Persian gwl (gul)\nClassical Persian گل (gol)\nProto-Indo-European *h₂ep-der.\nProto-Indo-Iranian *Hā́ps\nProto-Iranian *Hā́fš\nOld Persian 𐎠𐎱𐎡𐎹𐎠 (a-p-i-y-a)\nMiddle Persian ʾp̄\nClassical Persian آب (âb)\nClassical Persian گُلَاب (gulāb)\nMiddle Persian yḥ (īh)\nMiddle Persian ig\nClassical Persian ـِی (-ī)\nPersian گلابی\nگلاب (gulāb, “rosewater”) + ـی (-ī, “adjective forming suffix”), in reference to the pink color of rosewater.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%AF%D9%84%D8%A7%D8%A8%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

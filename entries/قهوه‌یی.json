@@ -1,0 +1,28 @@
+{
+  "id": "قهوه‌یی",
+  "headword": "قهوه‌یی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "qahwa-yī",
+    "ipa": "[qäɦ.wä.jíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari standard spelling of قَهْوَهای (qahwa-'ī)"
+        ]
+      }
+    }
+  ],
+  "etymology": "From قهوه (qahwa, “coffee”) + ـیی (-yī).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%82%D9%87%D9%88%D9%87%E2%80%8C%DB%8C%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

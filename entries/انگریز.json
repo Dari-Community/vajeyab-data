@@ -1,0 +1,28 @@
+{
+  "id": "انگریز",
+  "headword": "انگریز",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "angrēz",
+    "ipa": "[ʔäŋɡ.ɾéːz]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "British"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *h₂enk-der.\nProto-Germanic *angulaz\nProto-West Germanic *angul?\nProto-West Germanic *Angli\nOld English Engle\nProto-Indo-European *-iskos\nProto-Germanic *-iskaz\nProto-West Germanic *-isk\nOld English -isċ\nOld English Englisċder.\nOld French angleisbor.\nOld Galician-Portuguese engres\nPortuguese inglêsbor.\nHindi अंग्रेज़ (aṅgrez)bor.\n▲\nPortuguese inglêsbor.\nUrdu اَن٘گْریز (aṅgrez)bor.\nPersian انگریز\nBorrowed from Urdu اَن٘گْریز (angrez).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%DA%AF%D8%B1%DB%8C%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

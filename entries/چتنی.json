@@ -1,0 +1,35 @@
+{
+  "id": "چتنی",
+  "headword": "چتنی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čatnī",
+    "ipa": "[t͡ʃʰät̪.níː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "chutney (spicy condiment)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "relish (pickled sauce)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani چَٹْنی (caṭnī) / चटनी (caṭnī), from چَٹْنا (caṭnā) / चटना (caṭnā).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%AA%D9%86%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

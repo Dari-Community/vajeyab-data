@@ -1,0 +1,29 @@
+{
+  "id": "سیاح-2",
+  "headword": "سیاح",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "sayyāh",
+    "ipa": "[säj.jɑːʱ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a surname, Sayyah, from Arabic"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic سَيَّاح (sayyāḥ).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%DB%8C%D8%A7%D8%AD#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

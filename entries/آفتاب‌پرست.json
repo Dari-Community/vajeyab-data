@@ -1,0 +1,31 @@
+{
+  "id": "آفتاب‌پرست",
+  "headword": "آفتاب‌پرست",
+  "variants": [
+    "آفتابپرست"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "âftâb-parast",
+    "ipa": "[ʔɑːf.t̪ʰɑːb.pʰä.ɾást̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "sunflower"
+        ]
+      }
+    }
+  ],
+  "etymology": "From آفتاب (âftâb, “sun”) + ـپرست (-parast, “-worshipper”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D9%81%D8%AA%D8%A7%D8%A8%E2%80%8C%D9%BE%D8%B1%D8%B3%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "جواری",
+  "headword": "جواری",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jovâri",
+    "ipa": "[d͡ʒʊ.wɑː.ɾiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "maize"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani جُْوَار / जुवार (juvār).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%D9%88%D8%A7%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

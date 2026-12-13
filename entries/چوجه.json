@@ -1,0 +1,27 @@
+{
+  "id": "چوجه",
+  "headword": "چوجه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čuje",
+    "ipa": "[t͡ʃʰuː.d͡ʒá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alternative form of جوجه (“chick”)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D9%88%D8%AC%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

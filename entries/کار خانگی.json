@@ -1,0 +1,24 @@
+{
+  "id": "کار خانگی",
+  "headword": "کار خانگی",
+  "partOfSpeech": "noun",
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alternative spelling of کارخانگی (kār-xānagī, “homework”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "See the etymology of the corresponding lemma form.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D8%B1%20%D8%AE%D8%A7%D9%86%DA%AF%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

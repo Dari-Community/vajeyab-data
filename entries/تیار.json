@@ -1,0 +1,28 @@
+{
+  "id": "تیار",
+  "headword": "تیار",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "tayyār",
+    "ipa": "[t̪ʰäj.jɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "ready, prepared"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic طَيَّار (ṭayyār, “ready to fly, fledged”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%DB%8C%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

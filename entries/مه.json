@@ -1,0 +1,28 @@
+{
+  "id": "مه",
+  "headword": "مه",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mah",
+    "ipa": "[mäʱ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alternative form of ماه (mâh, “moon”)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

@@ -1,0 +1,27 @@
+{
+  "id": "افگندن",
+  "headword": "افگندن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "afgandan",
+    "ipa": "[ʔäf.ɡän̪.d̪án]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari form of افکندن (afkandan)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%81%DA%AF%D9%86%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

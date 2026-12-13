@@ -1,0 +1,41 @@
+{
+  "id": "بجه",
+  "headword": "بجه",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "baja",
+    "ipa": "[bä.d͡ʒá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "time, hour"
+        ]
+      },
+      "examples": [
+        {
+          "text": "چند بجه است؟ — چهار بجه است.",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "o'clock"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani بَجے / बजे (baje, “o'clock”).\nCognate with Nepali बजे (baje).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%AC%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

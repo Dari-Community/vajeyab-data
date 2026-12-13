@@ -1,0 +1,27 @@
+{
+  "id": "کدو",
+  "headword": "کدو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kodu"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Herati form of کدام (kodâm, “which”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "See the etymology of the corresponding lemma form.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%AF%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

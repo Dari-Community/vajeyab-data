@@ -1,0 +1,49 @@
+{
+  "id": "کولمبیا",
+  "headword": "کولمبیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "kōlambiyā",
+    "ipa": "[kʰoː.läm.bi.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Colombia (a country in South America)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Columbia (a river in the western United States and Canada)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Columbia (numerous cities, towns, unincorporated communities and census-designated places in the United States)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Columbia (a federal district of the United States)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Colombia.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%88%D9%84%D9%85%D8%A8%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

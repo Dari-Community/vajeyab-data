@@ -1,0 +1,27 @@
+{
+  "id": "اندورا",
+  "headword": "اندورا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "andōrrā",
+    "ipa": "[ʔän̪.d̪oːr.rɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Andorra (a microstate in Southern Europe, between Spain and France)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AF%D9%88%D8%B1%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

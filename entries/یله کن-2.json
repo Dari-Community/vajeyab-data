@@ -1,0 +1,31 @@
+{
+  "id": "یله کن-2",
+  "headword": "یله کن",
+  "variants": [
+    "ایلا کو"
+  ],
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "yala kun"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "inflection of یله کردن (yala kardan /yale kardan, “to release, to free”):",
+          "imperative"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DB%8C%D9%84%D9%87%20%DA%A9%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

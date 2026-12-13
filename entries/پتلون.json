@@ -1,0 +1,28 @@
+{
+  "id": "پتلون",
+  "headword": "پتلون",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "patlūn",
+    "ipa": "[pʰät̪.lúːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "pants, trousers"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *peh₂-\nProto-Indo-European *-énts\nProto-Indo-European *ph₂énts?\nProto-Hellenic *pánts\nAncient Greek πᾶς (pâs)\nAncient Greek ἔλεος (éleos)\nProto-Indo-European *-eti\nProto-Indo-European *-eyéti\nProto-Indo-European *-esyéti\nProto-Indo-European *-éh₁ti\nProto-Indo-European *-yeti\nProto-Indo-European *-éh₁yeti\nProto-Indo-European *-yeti\nProto-Indo-European *-éyeti\nAncient Greek -έω (-éō)\nAncient Greek ἐλεέω (eleéō)\nProto-Indo-European *-mṓ\nAncient Greek -μων (-mōn)\nAncient Greek ἐλεήμων (eleḗmōn)\nAncient Greek Παντελεήμων (Panteleḗmōn)der.\nItalian Pantalonebor.\nFrench pantalonbor.\nEnglish pantaloonbor.\nHindi पतलून (patlūn)der.\n▲\nEnglish pantaloonbor.\nUrdu پَتْلُون (patlūn)der.\nPersian پتلون\nBorrowed from Hindustani پَتْلُون / पतलून (patlūn).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%AA%D9%84%D9%88%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

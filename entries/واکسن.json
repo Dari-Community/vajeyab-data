@@ -1,0 +1,28 @@
+{
+  "id": "واکسن",
+  "headword": "واکسن",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "vâksan",
+    "ipa": "[wɑːk.sán]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "vaccine"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-Europeander.?\nLatin vacca\nProto-Indo-European *-nós\nProto-Indo-European *-iHnos\nProto-Italic *-īnos\nLatin -īnus\nLatin vaccinusder.\nFrench vaccinbor.\nPersian واکسن\nBorrowed from French vaccin.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%DA%A9%D8%B3%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

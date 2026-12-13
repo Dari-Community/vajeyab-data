@@ -1,0 +1,28 @@
+{
+  "id": "پس",
+  "headword": "پس",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "pas",
+    "ipa": "[pʰäs]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "afterwards"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian 𐭯𐭮 (ps /⁠pas⁠/, “then, afterwards, behind”), from Old Persian 𐎱𐎿𐎠 (p-s-a /⁠pasā⁠/), from Proto-Indo-Iranian *pasčáH, from Proto-Indo-European *pos-(sḱ)-kʷéh₁.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

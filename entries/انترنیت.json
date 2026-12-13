@@ -1,0 +1,28 @@
+{
+  "id": "انترنیت",
+  "headword": "انترنیت",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "intarnēt",
+    "ipa": "[ʔɪn̪.t̪ʰäɾ.néːt̪]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "the Internet"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English internet",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D8%B1%D9%86%DB%8C%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

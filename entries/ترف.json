@@ -1,0 +1,27 @@
+{
+  "id": "ترف",
+  "headword": "ترف",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "turf",
+    "ipa": "[t̪ʰʊɾf]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alternative form of ترب (torob, “radish”)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D9%81#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

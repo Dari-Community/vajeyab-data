@@ -1,0 +1,36 @@
+{
+  "id": "آچار",
+  "headword": "آچار",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "āčār",
+    "ipa": "[ʔɑː.t͡ʃʰɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "marinade"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "pickle"
+        ]
+      }
+    }
+  ],
+  "etymology": "Originally *“spice, garnish”, from a similar Middle Iranian source as Middle Persian [Book Pahlavi needed] (ʾp̄cʾl, ʾp̄zʾl /⁠abzār⁠/, “instrument, means; spice”) and the Old Armenian borrowing աւճառ, աճառ, օճառ (awčaṙ, ačaṙ, ōčaṙ), most likely from a Proto-Iranian compound *Habí-čārna- (literally “making/remedying around”), from *Habí- (from Proto-Indo-Iranian *Habʰí) + the root of *čārah (“remedy, means”) (compare Avestan 𐬗𐬁𐬭𐬁 (cārā), Middle Persian [Book Pahlavi needed] (cʾl /⁠čār⁠/), modern Persian چار (čâr), Old Armenian ճար (čar, “remedy, means”)), ultimately from Proto-Indo-European *h₂m̥bʰí (“around, on both sides”) and *kʷer- (“to make, produce, do”). Doublet of ابزار (abzâr, “tool, instrument, implement, means”). Cognate to Pashto اښار (āẍār, “acidic; sour; pickle; sadman”); and related to dialectal Armenian ավճոր (avčor, “garnish”) and dialectal Turkish avcar (“spices; taste, flavor”). However, many details remain disputed. More at Old Armenian օճառ (ōčaṙ).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%DA%86%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

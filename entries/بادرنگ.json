@@ -1,0 +1,32 @@
+{
+  "id": "بادرنگ",
+  "headword": "بادرنگ",
+  "variants": [
+    "بالنگ",
+    "وارنگ"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bâdrang",
+    "ipa": "[bɑːd̪.ɾáŋɡ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cucumber"
+        ]
+      }
+    }
+  ],
+  "etymology": "Inherited from Middle Persian [script needed] (wʾtlng /⁠wādrang⁠/, “citron”), from Sanskrit मातुलुङ्ग (mātuluṅga, “citron, citron tree”), ultimately from Dravidian.\nAkin to Manichaean Parthian [script needed] (wʾdrwng /⁠wādrūng⁠/, “lemon balm, balm mint”) and Iranian-borrowed Old Armenian վարունգ (varung), Mongolian батраш (batraš), Kalmyk батраш (batraş).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AF%D8%B1%D9%86%DA%AF#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

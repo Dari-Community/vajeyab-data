@@ -1,0 +1,29 @@
+{
+  "id": "کراچی-2",
+  "headword": "کراچی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "karāčī",
+    "ipa": "[kʰä.ɾɑː.t͡ʃʰíː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "cart, handcart, trolley"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani کِران٘چی (kirā̃cī) / किराँची (kirā̃cī).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%B1%D8%A7%DA%86%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

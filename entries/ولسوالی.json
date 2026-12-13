@@ -1,0 +1,28 @@
+{
+  "id": "ولسوالی",
+  "headword": "ولسوالی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "wuluswālī",
+    "ipa": "[wʊ.lʊs.wɑː.líː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a sub-division of ولایت (wilāyat): district"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Pashto ولس (wuləswali), from Classical Mongolian ᠤᠯᠤᠰ᠋ (ulus) + Arabic وَالِي (wālī).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D8%B3%D9%88%D8%A7%D9%84%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

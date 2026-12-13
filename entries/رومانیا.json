@@ -1,0 +1,31 @@
+{
+  "id": "رومانیا",
+  "headword": "رومانیا",
+  "variants": [
+    "رومانی"
+  ],
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "rōmāniyā",
+    "ipa": "[roː.mɑː.ni.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Romania (a country in Southeastern Europe)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English Romania, from Latin Romania.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D9%85%D8%A7%D9%86%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

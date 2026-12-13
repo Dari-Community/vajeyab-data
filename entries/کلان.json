@@ -1,0 +1,44 @@
+{
+  "id": "کلان",
+  "headword": "کلان",
+  "variants": [
+    "کلون"
+  ],
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "kalān",
+    "ipa": "[kʰä.lɑ́ːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "big, huge, massive"
+        ]
+      },
+      "examples": [
+        {
+          "text": "از خرد تا کلان",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "elder, older"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Parthian 𐫐𐫓𐫀𐫗 (klʾn /⁠kalān⁠/, “great, big; pure”). Related to Central Kurdish کەڵان (kellan, “big, great, giant”), کەڵە (kelle, “stud; male; male farm animal”) (as in کەڵەشێر (kelleşêr, “rooster”), کەڵەگا (kellega, “stud”)), Tat kələ (“great, big”) and the Armenian toponym Կաղանկատոյք (Kałankatoykʻ, literally “big habitation”). The ultimate origin is uncertain.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

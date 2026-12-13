@@ -1,0 +1,45 @@
+{
+  "id": "پسان",
+  "headword": "پسان",
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "pasān",
+    "ipa": "[pʰä.sɑ́ːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "later"
+        ]
+      },
+      "examples": [
+        {
+          "text": "من پسان بهت میگویم",
+          "source": "enwiktionary"
+        },
+        {
+          "text": "من ترا پسان میگویم",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "afterwards"
+        ]
+      }
+    }
+  ],
+  "etymology": "From پس (pas, “after, then, so”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%B3%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

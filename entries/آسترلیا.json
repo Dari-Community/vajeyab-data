@@ -1,0 +1,36 @@
+{
+  "id": "آسترلیا",
+  "headword": "آسترلیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "āstraliyā",
+    "ipa": "[ʔɑːst̪.ɾä.lí.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "alternative spelling of آسترالیا:",
+          "Australia (a country consisting of a main island, the island of Tasmania and other smaller islands, located in Oceania; historically, a collection of former colonies of the British Empire)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "alternative spelling of آسترالیا:",
+          "Australia (a continent consisting of the land on the Australian tectonic plate, i.e. Australia, New Guinea and intervening islands)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D8%B3%D8%AA%D8%B1%D9%84%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

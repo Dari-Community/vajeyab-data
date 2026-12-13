@@ -1,0 +1,24 @@
+{
+  "id": "دلتنگی",
+  "headword": "دلتنگی",
+  "senses": [
+    {
+      "definition": "احساس اندوه و کمبود در دوری از کسی یا چیزی.",
+      "domain": "emotion",
+      "examples": [
+        {
+          "text": "گاهی دلتنگی آدم را به گذشته می‌برد.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

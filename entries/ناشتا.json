@@ -1,0 +1,32 @@
+{
+  "id": "ناشتا",
+  "headword": "ناشتا",
+  "variants": [
+    "ناشتاب",
+    "نانشته"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "nāštā",
+    "ipa": "[nɑːʃ.t̪ʰɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "breakfast"
+        ]
+      }
+    }
+  ],
+  "etymology": "From original ناشتایی (nāštā'ī, nāštāyī), related to etymology above.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B4%D8%AA%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "کالا",
+  "headword": "کالا",
+  "variants": [
+    "کاله"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kâlâ",
+    "ipa": "[kʰɑː.lɑ́ː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "clothes, dress, attire; costume"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately a derivative of Proto-Iranian *kar- (“to do, make”), from Proto-Indo-European *kʷer- (“to make”). See Old Armenian կահ (kah) for more.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D8%A7%D9%84%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

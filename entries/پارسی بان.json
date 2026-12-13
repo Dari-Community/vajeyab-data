@@ -1,0 +1,33 @@
+{
+  "id": "پارسی بان",
+  "headword": "پارسی بان",
+  "variants": [
+    "پارسیوان",
+    "فارسی بان",
+    "فارسیوان"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "ipa": "[pʰɑːɾ.siː bɑːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "A Persian speaker (from Afghanistan, i.e. A Dari speaker)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Uncertain. But possibly from Pashto پارسیوان (pârsiwân), especially as پارسی (pārsī) is generally less common than فارسی (fārsī) in Persian, so this term being predominantly spelt with a پ (p) would be unusual if not from Pashto.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%D8%A7%D8%B1%D8%B3%DB%8C%20%D8%A8%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

@@ -1,0 +1,27 @@
+{
+  "id": "بوسنیا و هرزگوینا",
+  "headword": "بوسنیا و هرزگوینا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "bōsniyā u harziguwīnā",
+    "ipa": "[boːs.ní.jɑː ʊ́ häɾ.zɪ.ɡoː.wíː.nɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Bosnia and Herzegovina (a country on the Balkan Peninsula in Southeastern Europe)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%B3%D9%86%DB%8C%D8%A7%20%D9%88%20%D9%87%D8%B1%D8%B2%DA%AF%D9%88%DB%8C%D9%86%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

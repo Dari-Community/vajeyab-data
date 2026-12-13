@@ -1,0 +1,28 @@
+{
+  "id": "امبولانس",
+  "headword": "امبولانس",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "ambūlāns",
+    "ipa": "[ʔäm.buː.lɑ́ːns]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "ambulance"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from English ambulance",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%A8%D9%88%D9%84%D8%A7%D9%86%D8%B3#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

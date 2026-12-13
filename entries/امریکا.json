@@ -1,0 +1,38 @@
+{
+  "id": "امریکا",
+  "headword": "امریکا",
+  "variants": [
+    "آمْریکا"
+  ],
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "amrīkā",
+    "ipa": "[ʔäm.ɾiː.kʰɑ́ː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "America, the Americas (a supercontinent consisting of North America, Central America and South America regarded as a whole; in full, the Americas)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "America, United States of America (a country in North America; in full, United States of America; official name: ایالات متحدهٔ آمریکا (eyâlât-e mottahede-ye âmrikâ))"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *h₃emh₃-\nProto-Germanic *amalą\nProto-Indo-European *h₃reǵ-\nProto-Indo-European *-s\nProto-Indo-European *h₃rḗǵs\nProto-Celtic *rīxsbor.\nProto-Germanic *rīks\nProto-Germanic *Amalarīksder.\nProto-Indo-European *ḱey-\nProto-Indo-European *-mos\nProto-Indo-European *ḱóymos\nProto-Indo-European *teḱ-\nProto-Indo-European *-éyti\nProto-Indo-European *tḱéytibf.\nProto-Indo-European *tḱey-\nProto-Indo-European *-mos\nProto-Indo-European *tḱóymos\nProto-Germanic *haimaz\n▲\nProto-Germanic *rīks\nProto-Germanic *Haimarīksder.?\nItalian Amerigoder.\nNew Latin Americabor.\nArabic أَمْرِيكَا (ʔamrīkā)bor.\nPersian امریکا\nBorrowed from Arabic أَمْرِيكَا (ʔamrīkā).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "بحر",
+  "headword": "بحر",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bahr",
+    "ipa": "[bäɦɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "sea"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-West Semitic *baḥr-\nArabic بَحْر (baḥr)bor.\nPersian بحر\nBorrowed from Arabic بَحْر (baḥr).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%AD%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

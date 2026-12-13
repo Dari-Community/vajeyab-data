@@ -1,0 +1,28 @@
+{
+  "id": "سومالیا",
+  "headword": "سومالیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "sômâliyâ",
+    "ipa": "[soː.mɑː.li.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Somalia (a country in East Africa, in the Horn of Africa)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately from English Somalia.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%85%D8%A7%D9%84%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "تربوز",
+  "headword": "تربوز",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "tarbūz",
+    "ipa": "[t̪ʰäɾ.búːz]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari standard spelling of تربز (\"watermelon\")."
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%A8%D9%88%D8%B2#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

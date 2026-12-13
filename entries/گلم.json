@@ -1,0 +1,28 @@
+{
+  "id": "گلم",
+  "headword": "گلم",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "gilam",
+    "ipa": "[ɡɪ.lám]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Dari form of گلیم (gilēm /gelim, “carpet, rug”)"
+        ]
+      }
+    }
+  ],
+  "etymology": "See the etymology of the corresponding lemma form.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%AF%D9%84%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

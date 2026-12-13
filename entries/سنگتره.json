@@ -1,0 +1,28 @@
+{
+  "id": "سنگتره",
+  "headword": "سنگتره",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "sangtara",
+    "ipa": "[säŋɡ.t̪ʰá.ɾä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "tangerine, a type of orange"
+        ]
+      }
+    }
+  ],
+  "etymology": "Uncertain. The term is widely proposed to derive from Portuguese Sintra, Cintra (“a town in Lisbon, Portugal”). Comparable to the widespread practice of naming the fruit after Portugal: Iranian Persian پُرْتِقال (porteġâl).\nAttested in Early Mughal sources such as the Baburnama and Ain-i Akbari, the former being written pre–major Mughal–Portuguese diplomatic contact. Similar words appear in Indic languages, though the direction of the borrowing is unclear. According to Forbes, the fruit was renamed by Muhammad Shah to رَنْگْتَرَه (rangtara).\nOther theories\nThe Dictionary of Economic Products of India rejects the Portuguese origin and proposes a Sanskrit origin.\nBeveridge proposes a derivation from a village at the foot of the Bhutan Hills called Santrabārī, due to its orange groves.\nPossibly shaped by folk etymology. Elliot reanalyzed it as سنگ (sang) + تر (tar), literally “moist pips”. Compare the distribution of forms in the Indo-Aryan languages of Portuguese India, which lack [ɡ]: Bengali সান্তারা (śantara), Gujarati સંતરું (santrũ), Konkani संत्र (santra), Marathi संत्रे (santre).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B3%D9%86%DA%AF%D8%AA%D8%B1%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

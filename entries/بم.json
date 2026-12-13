@@ -1,0 +1,27 @@
+{
+  "id": "بم",
+  "headword": "بم",
+  "partOfSpeech": "preposition",
+  "pronunciation": {
+    "dari": "bəm"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Herati form of به (be, “to; in; for”)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 1
+}

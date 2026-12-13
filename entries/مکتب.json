@@ -1,0 +1,34 @@
+{
+  "id": "مکتب",
+  "headword": "مکتب",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "maktab",
+    "ipa": "[mäk.t̪ʰáb]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "school (educational institution)"
+        ]
+      },
+      "examples": [
+        {
+          "text": "مَن بِدُونِ خوَاهَرَم بَه مَکْتَب نَمیرَوَم.",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Borrowed from Arabic مَكْتَب (maktab).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%DA%A9%D8%AA%D8%A8#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

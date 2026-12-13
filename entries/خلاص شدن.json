@@ -1,0 +1,47 @@
+{
+  "id": "خلاص شدن",
+  "headword": "خلاص شدن",
+  "partOfSpeech": "verb",
+  "pronunciation": {
+    "dari": "xalās šudan",
+    "ipa": "[xä.lɑ́ːs ʃʊ.d̪än]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "to be depleted, to be finished"
+        ]
+      },
+      "examples": [
+        {
+          "text": "«چای دارین؟» / «نی، خلاص شده.»",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "to cease, to quit"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "to stop, to end"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AE%D9%84%D8%A7%D8%B5%20%D8%B4%D8%AF%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

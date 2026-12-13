@@ -1,0 +1,27 @@
+{
+  "id": "لاری",
+  "headword": "لاری",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "lārī"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "lorry, truck"
+        ]
+      }
+    }
+  ],
+  "etymology": "From English lorry.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

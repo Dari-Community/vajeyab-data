@@ -1,0 +1,28 @@
+{
+  "id": "اردو",
+  "headword": "اردو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "urdū",
+    "ipa": "[ʔʊɾ.d̪úː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "army"
+        ]
+      }
+    }
+  ],
+  "etymology": "Derived from Proto-Turkic *ordu (“army, camp”) (see Azerbaijani ordu, Turkish ordu, Turkmen orda). Compare horde.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D8%B1%D8%AF%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "اتفاق",
+  "headword": "اتفاق",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "ittifāq",
+    "ipa": "[ʔɪt̪.t̪ʰɪ.fɑːq]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "unity, oneness"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Arabic اِتِّفَاق (ittifāq).\nSense 5 in Dari is a semantic borrowing from Indo-Persian.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%81%D8%A7%D9%82#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

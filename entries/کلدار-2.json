@@ -1,0 +1,35 @@
+{
+  "id": "کلدار-2",
+  "headword": "کلدار",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kaldār",
+    "ipa": "[kʰäl̪.d̪ɑ́ːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "rupee (any of the monetary currencies used in India, Mauritius, Nepal, Pakistan, the Seychelles, and Sri Lanka)"
+        ]
+      },
+      "examples": [
+        {
+          "text": "با گذشت شش روز از ناچلشدن بانکنوتهای ۵۰۰ و یکهزاری کلدار هندی، بانک مرکزی تا کنون راه حلی برای تبادلهٔ این بانکنوتها را در یافت نکردهاست.",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Differing etymologies have been proposed:\n* Syncopic form of کَلَّهدَار (kalla-dār), from کَلَّه (kalla, “head”) + ـدَار (-dār, suffix indicating possession), in reference to the British monarch's effigy on rupee coins minted in British India.\n* Borrowed from Hindustani کَلْدار (kaldār) / कलदार (kaldār, “machined; rupee”), from کَل (kal) / कल (kal, “machine”) + ـدار (-dār) / -दार (-dār, suffix indicating possession).\nCompare Baluchi کلدار (kalladár, kaldár, “rupee; currency; money”), Pashto کلداره (kaldā́ra).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%D9%84%D8%AF%D8%A7%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
+  "homograph": 2
+}

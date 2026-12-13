@@ -1,0 +1,35 @@
+{
+  "id": "تازه",
+  "headword": "تازه",
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "tāza",
+    "ipa": "[t̪ʰɑː.zá]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "newly produced or obtained:",
+          "as in breaking news: breaking"
+        ]
+      },
+      "examples": [
+        {
+          "text": "خبر تازه امروز در افغانستان",
+          "source": "enwiktionary"
+        }
+      ]
+    }
+  ],
+  "etymology": "Inherited from Middle Persian *tāzag, which is unattested but borrowed into other languages: Baluchi تاجگ (tájag), Arabic طازَج (ṭāzaj).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%B2%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

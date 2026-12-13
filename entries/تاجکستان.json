@@ -1,0 +1,28 @@
+{
+  "id": "تاجکستان",
+  "headword": "تاجکستان",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "tājikistān",
+    "ipa": "[t̪ʰɑː.d͡ʒɪ.kʰɪs.t̪ʰɑ́ːn]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Tajikistan (a country in Central Asia)"
+        ]
+      }
+    }
+  ],
+  "etymology": "From تاجک (tâjik, “Tajik”) + ـستان (stân).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%AC%DA%A9%D8%B3%D8%AA%D8%A7%D9%86#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

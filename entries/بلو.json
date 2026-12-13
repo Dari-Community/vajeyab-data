@@ -1,0 +1,28 @@
+{
+  "id": "بلو",
+  "headword": "بلو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bilaw",
+    "ipa": "[bɪ.läw]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "a sharpening stone, whetstone, honestone"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Turkic, ultimately from Proto-Turkic *bilegü.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%84%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

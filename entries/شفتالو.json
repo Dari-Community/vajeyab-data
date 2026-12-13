@@ -1,0 +1,28 @@
+{
+  "id": "شفتالو",
+  "headword": "شفتالو",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "šaftâlu",
+    "ipa": "[ʃäf.t̪ʰɑː.lúː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "peach"
+        ]
+      }
+    }
+  ],
+  "etymology": "From Middle Persian [Book Pahlavi needed] (špt'twk' /⁠šiftālūg⁠/, “peach”), a compound describing its texture of [Term?] (/⁠šift⁠/, “milk”) via Northwestern Iranian from Proto-Iranian *xšwiptah (“milk”) and [Book Pahlavi needed] (ʾlwk' /⁠ālūg⁠/, “plum”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%B4%D9%81%D8%AA%D8%A7%D9%84%D9%88#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

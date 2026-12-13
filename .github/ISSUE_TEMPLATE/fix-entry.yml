@@ -1,0 +1,16 @@
+name: اصلاح یک مدخل
+description: معنا، تلفظ یا نمونهٔ یک واژه را اصلاح کنید
+labels: ["fix"]
+body:
+  - type: input
+    id: word
+    attributes:
+      label: واژه
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: چه چیزی نادرست است و درستش چیست؟
+    validations:
+      required: true

@@ -1,0 +1,31 @@
+{
+  "id": "همیالی",
+  "headword": "همیالی",
+  "variants": [
+    "امیالی"
+  ],
+  "partOfSpeech": "adverb",
+  "pronunciation": {
+    "dari": "hamyālē",
+    "ipa": "[ʔäm.jɑ́ː.leː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "now; right now, just now"
+        ]
+      }
+    }
+  ],
+  "etymology": "Univerbation of همین (hamīn /hamin, “this very”) + حالا (hālā /hâlâ, “now”). Compare dialectal Tajik амолӣ (amoli).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%87%D9%85%DB%8C%D8%A7%D9%84%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

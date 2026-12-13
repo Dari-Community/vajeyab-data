@@ -1,0 +1,26 @@
+{
+  "id": "آفری",
+  "headword": "آفری",
+  "partOfSpeech": "interjection",
+  "pronunciation": {
+    "dari": "âfari"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Herati form of آفرین (āfarīn /âfarin, “well done, bravo”)"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D9%81%D8%B1%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

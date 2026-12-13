@@ -1,0 +1,28 @@
+{
+  "id": "کیله",
+  "headword": "کیله",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "kēla",
+    "ipa": "[kʰeː.lä]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "banana"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Hindustani کیلا (kelā) / केला (kelā), from Sanskrit कदल (kadala).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%A9%DB%8C%D9%84%D9%87#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

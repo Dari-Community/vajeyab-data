@@ -1,0 +1,28 @@
+{
+  "id": "اشتک",
+  "headword": "اشتک",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "uštuk",
+    "ipa": "[ʔʊʃ.t̪ʰʊk]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "baby (small child)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Unknown. Possibly derived from Classical Persian اِشْتَک (ištak) (see below).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D8%B4%D8%AA%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

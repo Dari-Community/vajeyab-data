@@ -1,0 +1,32 @@
+{
+  "id": "بدمعاش",
+  "headword": "بدمعاش",
+  "variants": [
+    "بد معاش",
+    "بدماش"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "bad-ma'āš",
+    "ipa": "[bäd̪.mä.ʔɑːʃ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "hoodlum, thug, outlaw, bully"
+        ]
+      }
+    }
+  ],
+  "etymology": "From بد (bad, “bad, evil”) + معاش (ma'āš /ma'âš, “salary, living”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%85%D8%B9%D8%A7%D8%B4#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

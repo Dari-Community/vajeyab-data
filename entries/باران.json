@@ -1,0 +1,24 @@
+{
+  "id": "باران",
+  "headword": "باران",
+  "senses": [
+    {
+      "definition": "قطره‌های آبی که از ابرها به زمین می‌بارند.",
+      "domain": "nature",
+      "examples": [
+        {
+          "text": "باران نرم بهاری کوچه را تازه کرد.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    }
+  ],
+  "notes": "Migrated from the first Vajeyab prototype. Needs part of speech, pronunciation and review."
+}

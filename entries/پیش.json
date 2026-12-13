@@ -1,0 +1,28 @@
+{
+  "id": "پیش",
+  "headword": "پیش",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "pēš",
+    "ipa": "[pʰeːʃ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "damma (vowel diacritic)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Inherited from Middle Persian [Book Pahlavi needed] (pyš /⁠pēš⁠/, “before, past, beside”), of unclear further origin. Multiple theories have been proposed:\nProposed etymologies\n* Horn takes the word as a derivative of Old Persian [script needed] (patiš, “against”), from Proto-Iranian *pati- (“against”), itself from Proto-Indo-European *per- (“in front; first”); this is rejected by Hubschmann.\n* Nyberg considers the word as a southwestern dialectal form of Old Persian [script needed] (paišiyā, “in front, before”); however, he does not elaborate further.\n* Gershevitch derives the word from Proto-Iranian *pasya-, from Proto-Iranian *pas- (“to observe, look”) (with phonetic assimilation of *sy- to š-, à la the shift from Proto-Iranian *kacyápah (“tortoise, turtle”) to Persian کشف (kašaf, “tortoise, turtle”)), from Proto-Indo-European *speḱ- (“to see, look, observe”).\n* Most likely, according to Edelman, is a derivation from an earlier Proto-Iranian *pati-aši- (“before or against one's eyes”), from Proto-Iranian *pati- (“against”) + *Háši (“eye”), the latter from Proto-Indo-Iranian *Hákši (“eye”). This would make the word an exact cognate with Sanskrit प्रत्यक्ष (pratyakṣa, “present before the eyes, obvious, clear”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%BE%DB%8C%D8%B4#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "چاشت",
+  "headword": "چاشت",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "čāšt"
+  },
+  "senses": [
+    {
+      "definition": "وعدهٔ غذایی میان صبح و شام؛ نان چاشت.",
+      "domain": "everyday",
+      "examples": [
+        {
+          "text": "امروز چاشت قابلی خوردیم.",
+          "source": "vajeyab-v0"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "noon, midday"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "vajeyab-v0",
+      "ref": "https://github.com/Dari-Community/vajeyab"
+    },
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D8%A7%D8%B4%D8%AA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Merged: first sense from the Vajeyab prototype, second from English Wiktionary. Editor should decide whether they are one sense (midday meal / midday) and write the Dari definition."
+}

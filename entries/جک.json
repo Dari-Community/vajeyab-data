@@ -1,0 +1,27 @@
+{
+  "id": "جک",
+  "headword": "جک",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "jak"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "jug"
+        ]
+      }
+    }
+  ],
+  "etymology": "Originally a churning pot.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AC%DA%A9#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "آسترالیا",
+  "headword": "آسترالیا",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "āstrāliyā",
+    "ipa": "[ʔɑːst̪.ɾɑː.lí.jɑː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Australia (a country consisting of a main island, the island of Tasmania and other smaller islands, located in Oceania; historically, a collection of former colonies of the British Empire)"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "Australia (a continent consisting of the land on the Australian tectonic plate, i.e. Australia, New Guinea and intervening islands)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *h₂ews-\nProto-Indo-European *-s\nProto-Indo-European *h₂éwss?\nProto-Indo-European *-teros\nProto-Indo-European *h₂éwsteros\nProto-Italic *austeros\nLatin auster\nProto-Indo-European *h₂el-\nProto-Indo-European *-is\nProto-Indo-European *h₂élisder.?\nProto-Italic *-ālis\nLatin -alis\nLatin austrālis\nProto-Indo-European *-(i)yós\nProto-Italic *-ijos\nProto-Italic *-ios\nOld Latin -ios\nLatin -ius\nLatin -iader.\nEnglish -ia\n▲\nLatin terra austrālis incōgnitainflu.\nEnglish Australiabor.\nPersian آسترالیا\nBorrowed from English Australia.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A2%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

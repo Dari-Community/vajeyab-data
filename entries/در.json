@@ -1,0 +1,68 @@
+{
+  "id": "در",
+  "headword": "در",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "dar",
+    "ipa": "[d̪äɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "door"
+        ]
+      },
+      "examples": [
+        {
+          "text": "در باز شد.",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "lid"
+        ]
+      },
+      "examples": [
+        {
+          "text": "در تابه",
+          "source": "enwiktionary"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "en": [
+          "court"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "topic, subject"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "chapter"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nProto-Indo-European *dʰwer-der.\nOld Persian 𐎯𐎺𐎼𐎹𐎠 (du-v-r-y-a)\nMiddle Persian 𐫅𐫡 (dr /⁠dar⁠/)\nPersian در\nInherited from Middle Persian 𐫅𐫡 (dr /⁠dar⁠/, “gate, court, palace, chapter, subject”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%AF%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "میدان هوایی",
+  "headword": "میدان هوایی",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "maydān-i hawāyī",
+    "ipa": "[mäj.d̪ɑː.nɪ hä.wɑː.jiː]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "airport"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%DB%8C%D8%AF%D8%A7%D9%86%20%D9%87%D9%88%D8%A7%DB%8C%DB%8C#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

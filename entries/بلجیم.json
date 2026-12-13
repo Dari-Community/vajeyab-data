@@ -1,0 +1,28 @@
+{
+  "id": "بلجیم",
+  "headword": "بلجیم",
+  "partOfSpeech": "proper-noun",
+  "pronunciation": {
+    "dari": "baljīm",
+    "ipa": "[bäl.d͡ʒíːm]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "Belgium (a country in Western Europe that has borders with the Netherlands, Germany, Luxembourg and France)"
+        ]
+      }
+    }
+  ],
+  "etymology": "Derived from English Belgium, probably via Pashto بېلجيم and Urdu بیلجیم.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A8%D9%84%D8%AC%DB%8C%D9%85#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

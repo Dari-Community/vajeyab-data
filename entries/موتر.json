@@ -1,0 +1,35 @@
+{
+  "id": "موتر",
+  "headword": "موتر",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "mōtar",
+    "ipa": "[moː.t̪ʰäɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "car"
+        ]
+      }
+    },
+    {
+      "translations": {
+        "en": [
+          "motor"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nLatin mōtorder.\nMiddle English motour\nEnglish motorbor.\nPersian موتر\nBorrowed from English motor.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%AA%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

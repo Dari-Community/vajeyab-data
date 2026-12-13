@@ -1,0 +1,31 @@
+{
+  "id": "چقر",
+  "headword": "چقر",
+  "variants": [
+    "چوقور"
+  ],
+  "partOfSpeech": "adjective",
+  "pronunciation": {
+    "dari": "čuqur",
+    "ipa": "[t͡ʃʰʊ.qʊ́ɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "deep"
+        ]
+      }
+    }
+  ],
+  "etymology": "Borrowed from Chagatai چوقور (čoqur, “deep”). Compare Uzbek chuqur (“deep; pit”), Turkish çukur (“pit”), and Azerbaijani çuxur (“pit”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%DA%86%D9%82%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

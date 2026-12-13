@@ -1,0 +1,33 @@
+{
+  "id": "فیل‌مرغ",
+  "headword": "فیل‌مرغ",
+  "variants": [
+    "پیلمرغ",
+    "فیل مرغ",
+    "پِیل مُرْغ"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "fīl-murġ",
+    "ipa": "[fiːl.mʊɾɣ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "turkey"
+        ]
+      }
+    }
+  ],
+  "etymology": "Etymology tree\nAkkadian 𒄠𒋛 (pīru)der.\nMiddle Persian pyl (/⁠pīl⁠/)bor.\nArabic فِيل (fīl)bor.\nPersian فیل (fīl)\nPersian مرغ (murġ)\nPersian فیلمرغ\nFrom فیل (fīl, “elephant”) + مرغ (murġ, “bird”).",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%81%DB%8C%D9%84%E2%80%8C%D9%85%D8%B1%D8%BA#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

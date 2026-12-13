@@ -1,0 +1,31 @@
+{
+  "id": "انجنیر",
+  "headword": "انجنیر",
+  "variants": [
+    "انژنیر"
+  ],
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "injinīr",
+    "ipa": "[ʔɪn.d͡ʒɪ.niːɾ]"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "engineer"
+        ]
+      }
+    }
+  ],
+  "etymology": "Ultimately from English engineer.",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AC%D9%86%DB%8C%D8%B1#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}

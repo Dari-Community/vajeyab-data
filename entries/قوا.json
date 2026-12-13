@@ -1,0 +1,26 @@
+{
+  "id": "قوا",
+  "headword": "قوا",
+  "partOfSpeech": "noun",
+  "pronunciation": {
+    "dari": "quvâ"
+  },
+  "senses": [
+    {
+      "translations": {
+        "en": [
+          "military, forces"
+        ]
+      }
+    }
+  ],
+  "status": "draft",
+  "sources": [
+    {
+      "id": "enwiktionary",
+      "ref": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A7#Persian",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
+}
