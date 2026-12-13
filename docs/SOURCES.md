@@ -17,7 +17,7 @@ Every entry lists its sources. Only openly licensed material may be imported.
 
 These help decide which words to add first. Their sentences are **not** copied into entries without permission.
 
-- Leipzig Wortschatz, Dari community corpus 2017 (71,489 sentences)
+- Leipzig Corpora Collection, Dari `prs_community_2017` (71,489 sentences; about 71% turned out to be Pashto and is filtered out). **Used for the current frequency list.**
 - RFE/RL Afghan Dari news corpus (CC BY-NC-SA 4.0)
 - Aim Foundation and Anjuman-e Adabi Nayestan Dari literature corpora (CC BY-NC 4.0)
 

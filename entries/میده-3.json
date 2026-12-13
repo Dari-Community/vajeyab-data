@@ -15,6 +15,8 @@
       }
     }
   ],
+  "homograph": 3,
+  "frequencyRank": 3513,
   "status": "draft",
   "sources": [
     {
@@ -23,6 +25,5 @@
       "license": "CC BY-SA 4.0"
     }
   ],
-  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review.",
-  "homograph": 3
+  "notes": "Imported from English Wiktionary (senses tagged Dari). Needs a Dari definition and review."
 }

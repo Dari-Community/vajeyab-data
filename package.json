@@ -8,6 +8,7 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",
+    "frequency": "node scripts/frequency.mjs",
     "import:wiktionary": "node scripts/import-wiktionary.mjs"
   },
   "devDependencies": {
