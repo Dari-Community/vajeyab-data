@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/Dari-Community/vajeyab-data/schema/entry.schema.json",
+  "$id": "https://github.com/Laal-Community/vajeyab-data/schema/entry.schema.json",
   "title": "Vajeyab dictionary entry",
   "description": "One headword of the Vajeyab Dari dictionary. Modelled loosely on OASIS DMLex core (entry > sense) with Dari-specific fields.",
   "type": "object",

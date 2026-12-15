@@ -5,7 +5,7 @@ Every entry lists its sources. Only openly licensed material may be imported.
 | id | Source | Licence | Used for |
 |---|---|---|---|
 | `editor` | Written by Vajeyab editors | CC BY-SA 4.0 | Definitions, examples |
-| `vajeyab-v0` | First Vajeyab prototype (Dari-Community/vajeyab) | Dari Community | 12 starter entries |
+| `vajeyab-v0` | First Vajeyab prototype (Laal-Community/vajeyab) | Laal Community | 12 starter entries |
 | `enwiktionary` | English Wiktionary, Persian entries tagged Dari, via [kaikki.org](https://kaikki.org/dictionary/Persian/index.html) | CC BY-SA 4.0 | English glosses, pronunciation, etymology |
 | `fawiktionary` | Persian Wiktionary | CC BY-SA 4.0 | Planned |
 | `wikidata` | Wikidata Lexemes | CC0 | Planned |
